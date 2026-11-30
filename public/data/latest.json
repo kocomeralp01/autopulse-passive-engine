@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:22:43.025Z",
+  "generatedAt": "2026-11-30T07:52:51.779Z",
   "sourcesStatus": {
     "deals": "live",
     "ai": "live",
@@ -16,6 +16,46 @@
     {
       "id": "deal-1",
       "slug": "suicide-squad-kill-the-justice-league-deal1",
+      "category": "deal",
+      "categoryLabel": "Flash Deal",
+      "title": "Suicide Squad: Kill the Justice League",
+      "subtitle": "95% OFF — $3.50 (Reg. $69.99)",
+      "description": "Suicide Squad: Kill the Justice League is currently discounted by 95% down to $3.50 from $69.99. Rating: Mixed (62%).",
+      "badge": "-95%",
+      "metricPrimary": "$3.50",
+      "metricSecondary": "Was $69.99",
+      "ratingText": "Mixed",
+      "ratingScore": 62,
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/315210/capsule_231x87.jpg?t=1777940046",
+      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=nElHdz4mfGHOefEMRTpTnrjE5pvPoQzCxzW%252BG51Wd1s%253D&utm_source=autopulse&utm_medium=radar",
+      "partnerLinks": [
+        {
+          "label": "Instant Gaming Price Check",
+          "url": "https://www.instant-gaming.com/en/search/?q=Suicide%20Squad%3A%20Kill%20the%20Justice%20League&igr=gamer-pulse"
+        },
+        {
+          "label": "G2A Global Key Check",
+          "url": "https://www.g2a.com/search?query=Suicide%20Squad%3A%20Kill%20the%20Justice%20League&ref=autopulse"
+        },
+        {
+          "label": "Amazon Digital / Gear",
+          "url": "https://www.amazon.com/s?k=Suicide%20Squad%3A%20Kill%20the%20Justice%20League&tag=autopulse-20"
+        }
+      ],
+      "pros": [
+        "Save 95% ($66.49) compared to retail price",
+        "Verified community score: 62% (Mixed)",
+        "Instant digital delivery with global comparison options"
+      ],
+      "cons": [
+        "Flash discount window can expire within hours",
+        "Regional activation rules may vary by storefront"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "deal-2",
+      "slug": "suicide-squad-kill-the-justice-league-deal2",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Suicide Squad: Kill the Justice League",
@@ -54,8 +94,8 @@
       "hasDetailPage": true
     },
     {
-      "id": "deal-2",
-      "slug": "bread-and-fred-deal2",
+      "id": "deal-3",
+      "slug": "bread-and-fred-deal3",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Bread and Fred",
@@ -94,37 +134,37 @@
       "hasDetailPage": true
     },
     {
-      "id": "deal-3",
-      "slug": "suicide-squad-kill-the-justice-league-deal3",
+      "id": "deal-4",
+      "slug": "suicide-squad-kill-the-justice-league-digital-deluxe-edition-deal4",
       "category": "deal",
       "categoryLabel": "Flash Deal",
-      "title": "Suicide Squad: Kill the Justice League",
-      "subtitle": "96% OFF — $3.08 (Reg. $69.99)",
-      "description": "Suicide Squad: Kill the Justice League is currently discounted by 96% down to $3.08 from $69.99. Rating: Mixed (62%).",
-      "badge": "-96%",
-      "metricPrimary": "$3.08",
-      "metricSecondary": "Was $69.99",
-      "ratingText": "Mixed",
-      "ratingScore": 62,
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/315210/capsule_231x87.jpg?t=1777940046",
-      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=nF9%252FdPXYPajMwowT9vhxtb%252BbzqK%252FsuFSBFt5snmLx24%253D&utm_source=autopulse&utm_medium=radar",
+      "title": "Suicide Squad: Kill the Justice League - Digital Deluxe Edition",
+      "subtitle": "95% OFF — $5.00 (Reg. $99.99)",
+      "description": "Suicide Squad: Kill the Justice League - Digital Deluxe Edition is currently discounted by 95% down to $5.00 from $99.99. Rating: Verified (0%).",
+      "badge": "-95%",
+      "metricPrimary": "$5.00",
+      "metricSecondary": "Was $99.99",
+      "ratingText": "Positive",
+      "ratingScore": 0,
+      "thumb": "https://sttc.gamersgate.com/images/product/suicide-squad-kill-the-justice-league-digital-deluxe-edition/cover-180-c29cf2.jpg",
+      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=tgoizJLrmwbzR5Zj8j3F%252Fhc9TxYMIv7AtH31aRp6Li4%253D&utm_source=autopulse&utm_medium=radar",
       "partnerLinks": [
         {
           "label": "Instant Gaming Price Check",
-          "url": "https://www.instant-gaming.com/en/search/?q=Suicide%20Squad%3A%20Kill%20the%20Justice%20League&igr=gamer-pulse"
+          "url": "https://www.instant-gaming.com/en/search/?q=Suicide%20Squad%3A%20Kill%20the%20Justice%20League%20-%20Digital%20Deluxe%20Edition&igr=gamer-pulse"
         },
         {
           "label": "G2A Global Key Check",
-          "url": "https://www.g2a.com/search?query=Suicide%20Squad%3A%20Kill%20the%20Justice%20League&ref=autopulse"
+          "url": "https://www.g2a.com/search?query=Suicide%20Squad%3A%20Kill%20the%20Justice%20League%20-%20Digital%20Deluxe%20Edition&ref=autopulse"
         },
         {
           "label": "Amazon Digital / Gear",
-          "url": "https://www.amazon.com/s?k=Suicide%20Squad%3A%20Kill%20the%20Justice%20League&tag=autopulse-20"
+          "url": "https://www.amazon.com/s?k=Suicide%20Squad%3A%20Kill%20the%20Justice%20League%20-%20Digital%20Deluxe%20Edition&tag=autopulse-20"
         }
       ],
       "pros": [
-        "Save 96% ($66.91) compared to retail price",
-        "Verified community score: 62% (Mixed)",
+        "Save 95% ($94.99) compared to retail price",
+        "Verified community score: 0% (Positive)",
         "Instant digital delivery with global comparison options"
       ],
       "cons": [
@@ -134,8 +174,8 @@
       "hasDetailPage": true
     },
     {
-      "id": "deal-4",
-      "slug": "suicide-squad-kill-the-justice-league-deal4",
+      "id": "deal-5",
+      "slug": "suicide-squad-kill-the-justice-league-deal5",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Suicide Squad: Kill the Justice League",
@@ -174,46 +214,6 @@
       "hasDetailPage": true
     },
     {
-      "id": "deal-5",
-      "slug": "suicide-squad-kill-the-justice-league-deal5",
-      "category": "deal",
-      "categoryLabel": "Flash Deal",
-      "title": "Suicide Squad: Kill the Justice League",
-      "subtitle": "95% OFF — $3.50 (Reg. $69.99)",
-      "description": "Suicide Squad: Kill the Justice League is currently discounted by 95% down to $3.50 from $69.99. Rating: Mixed (62%).",
-      "badge": "-95%",
-      "metricPrimary": "$3.50",
-      "metricSecondary": "Was $69.99",
-      "ratingText": "Mixed",
-      "ratingScore": 62,
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/315210/capsule_231x87.jpg?t=1777940046",
-      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=ER%252FfOp0PmIbG%252BkoMMkNkd8JljZgzqnQqdZLU%252Bz1MekQ%253D&utm_source=autopulse&utm_medium=radar",
-      "partnerLinks": [
-        {
-          "label": "Instant Gaming Price Check",
-          "url": "https://www.instant-gaming.com/en/search/?q=Suicide%20Squad%3A%20Kill%20the%20Justice%20League&igr=gamer-pulse"
-        },
-        {
-          "label": "G2A Global Key Check",
-          "url": "https://www.g2a.com/search?query=Suicide%20Squad%3A%20Kill%20the%20Justice%20League&ref=autopulse"
-        },
-        {
-          "label": "Amazon Digital / Gear",
-          "url": "https://www.amazon.com/s?k=Suicide%20Squad%3A%20Kill%20the%20Justice%20League&tag=autopulse-20"
-        }
-      ],
-      "pros": [
-        "Save 95% ($66.49) compared to retail price",
-        "Verified community score: 62% (Mixed)",
-        "Instant digital delivery with global comparison options"
-      ],
-      "cons": [
-        "Flash discount window can expire within hours",
-        "Regional activation rules may vary by storefront"
-      ],
-      "hasDetailPage": true
-    },
-    {
       "id": "deal-6",
       "slug": "suicide-squad-kill-the-justice-league-deal6",
       "category": "deal",
@@ -227,7 +227,7 @@
       "ratingText": "Mixed",
       "ratingScore": 62,
       "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/315210/capsule_231x87.jpg?t=1777940046",
-      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=nElHdz4mfGHOefEMRTpTnrjE5pvPoQzCxzW%252BG51Wd1s%253D&utm_source=autopulse&utm_medium=radar",
+      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=ER%252FfOp0PmIbG%252BkoMMkNkd8JljZgzqnQqdZLU%252Bz1MekQ%253D&utm_source=autopulse&utm_medium=radar",
       "partnerLinks": [
         {
           "label": "Instant Gaming Price Check",
@@ -335,7 +335,167 @@
     },
     {
       "id": "deal-9",
-      "slug": "the-book-of-unwritten-tales-collection-deal9",
+      "slug": "back-4-blood-deluxe-edition-deal9",
+      "category": "deal",
+      "categoryLabel": "Flash Deal",
+      "title": "Back 4 Blood: Deluxe Edition",
+      "subtitle": "90% OFF — $9.00 (Reg. $89.99)",
+      "description": "Back 4 Blood: Deluxe Edition is currently discounted by 90% down to $9.00 from $89.99. Rating: Verified (0%).",
+      "badge": "-90%",
+      "metricPrimary": "$9.00",
+      "metricSecondary": "Was $89.99",
+      "ratingText": "Positive",
+      "ratingScore": 0,
+      "thumb": "https://sttc.gamersgate.com/images/product/back-4-blood-deluxe-edition/cover-180-267524.jpg",
+      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=DsVZksUaY6cejk55RLjG0ewbZKRdc1yZb2dvIpgMRkE%253D&utm_source=autopulse&utm_medium=radar",
+      "partnerLinks": [
+        {
+          "label": "Instant Gaming Price Check",
+          "url": "https://www.instant-gaming.com/en/search/?q=Back%204%20Blood%3A%20Deluxe%20Edition&igr=gamer-pulse"
+        },
+        {
+          "label": "G2A Global Key Check",
+          "url": "https://www.g2a.com/search?query=Back%204%20Blood%3A%20Deluxe%20Edition&ref=autopulse"
+        },
+        {
+          "label": "Amazon Digital / Gear",
+          "url": "https://www.amazon.com/s?k=Back%204%20Blood%3A%20Deluxe%20Edition&tag=autopulse-20"
+        }
+      ],
+      "pros": [
+        "Save 90% ($80.99) compared to retail price",
+        "Verified community score: 0% (Positive)",
+        "Instant digital delivery with global comparison options"
+      ],
+      "cons": [
+        "Flash discount window can expire within hours",
+        "Regional activation rules may vary by storefront"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "deal-10",
+      "slug": "back-4-blood-ultimate-edition-deal10",
+      "category": "deal",
+      "categoryLabel": "Flash Deal",
+      "title": "Back 4 Blood: Ultimate Edition",
+      "subtitle": "90% OFF — $10.00 (Reg. $99.99)",
+      "description": "Back 4 Blood: Ultimate Edition is currently discounted by 90% down to $10.00 from $99.99. Rating: Verified (0%).",
+      "badge": "-90%",
+      "metricPrimary": "$10.00",
+      "metricSecondary": "Was $99.99",
+      "ratingText": "Positive",
+      "ratingScore": 0,
+      "thumb": "https://sttc.gamersgate.com/images/product/back-4-blood-ultimate-edition/cover-180-91231d.jpg",
+      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=xE7s2aIoacWIR7KUB5JKVzQl7e6dKRuaKRN8R1%252F2QcU%253D&utm_source=autopulse&utm_medium=radar",
+      "partnerLinks": [
+        {
+          "label": "Instant Gaming Price Check",
+          "url": "https://www.instant-gaming.com/en/search/?q=Back%204%20Blood%3A%20Ultimate%20Edition&igr=gamer-pulse"
+        },
+        {
+          "label": "G2A Global Key Check",
+          "url": "https://www.g2a.com/search?query=Back%204%20Blood%3A%20Ultimate%20Edition&ref=autopulse"
+        },
+        {
+          "label": "Amazon Digital / Gear",
+          "url": "https://www.amazon.com/s?k=Back%204%20Blood%3A%20Ultimate%20Edition&tag=autopulse-20"
+        }
+      ],
+      "pros": [
+        "Save 90% ($89.99) compared to retail price",
+        "Verified community score: 0% (Positive)",
+        "Instant digital delivery with global comparison options"
+      ],
+      "cons": [
+        "Flash discount window can expire within hours",
+        "Regional activation rules may vary by storefront"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "deal-11",
+      "slug": "strange-brigade-deluxe-edition-deal11",
+      "category": "deal",
+      "categoryLabel": "Flash Deal",
+      "title": "Strange Brigade - Deluxe Edition",
+      "subtitle": "90% OFF — $8.00 (Reg. $79.99)",
+      "description": "Strange Brigade - Deluxe Edition is currently discounted by 90% down to $8.00 from $79.99. Rating: Verified (0%).",
+      "badge": "-90%",
+      "metricPrimary": "$8.00",
+      "metricSecondary": "Was $79.99",
+      "ratingText": "Positive",
+      "ratingScore": 0,
+      "thumb": "https://sttc.gamersgate.com/images/product/strange-brigade-deluxe-edition/cover-180-0ff6d5.jpg",
+      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=ut1jqPlDrAYP%252BfA%252BWwDTf7DX%252B69aQWre5UlfuOLtLwE%253D&utm_source=autopulse&utm_medium=radar",
+      "partnerLinks": [
+        {
+          "label": "Instant Gaming Price Check",
+          "url": "https://www.instant-gaming.com/en/search/?q=Strange%20Brigade%20-%20Deluxe%20Edition&igr=gamer-pulse"
+        },
+        {
+          "label": "G2A Global Key Check",
+          "url": "https://www.g2a.com/search?query=Strange%20Brigade%20-%20Deluxe%20Edition&ref=autopulse"
+        },
+        {
+          "label": "Amazon Digital / Gear",
+          "url": "https://www.amazon.com/s?k=Strange%20Brigade%20-%20Deluxe%20Edition&tag=autopulse-20"
+        }
+      ],
+      "pros": [
+        "Save 90% ($71.99) compared to retail price",
+        "Verified community score: 0% (Positive)",
+        "Instant digital delivery with global comparison options"
+      ],
+      "cons": [
+        "Flash discount window can expire within hours",
+        "Regional activation rules may vary by storefront"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "deal-12",
+      "slug": "sniper-elite-4-deluxe-edition-deal12",
+      "category": "deal",
+      "categoryLabel": "Flash Deal",
+      "title": "Sniper Elite 4 Deluxe Edition",
+      "subtitle": "90% OFF — $9.00 (Reg. $89.99)",
+      "description": "Sniper Elite 4 Deluxe Edition is currently discounted by 90% down to $9.00 from $89.99. Rating: Verified (0%).",
+      "badge": "-90%",
+      "metricPrimary": "$9.00",
+      "metricSecondary": "Was $89.99",
+      "ratingText": "Positive",
+      "ratingScore": 0,
+      "thumb": "https://sttc.gamersgate.com/images/product/sniper-elite-4-deluxe-edition/cover-180-1ebfb1.jpg",
+      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=Kp3%252BW%252B6AtA%252FpJ5TzS9HpxUmOT0xZIWoiB%252BEgs%252F9JzpU%253D&utm_source=autopulse&utm_medium=radar",
+      "partnerLinks": [
+        {
+          "label": "Instant Gaming Price Check",
+          "url": "https://www.instant-gaming.com/en/search/?q=Sniper%20Elite%204%20Deluxe%20Edition&igr=gamer-pulse"
+        },
+        {
+          "label": "G2A Global Key Check",
+          "url": "https://www.g2a.com/search?query=Sniper%20Elite%204%20Deluxe%20Edition&ref=autopulse"
+        },
+        {
+          "label": "Amazon Digital / Gear",
+          "url": "https://www.amazon.com/s?k=Sniper%20Elite%204%20Deluxe%20Edition&tag=autopulse-20"
+        }
+      ],
+      "pros": [
+        "Save 90% ($80.99) compared to retail price",
+        "Verified community score: 0% (Positive)",
+        "Instant digital delivery with global comparison options"
+      ],
+      "cons": [
+        "Flash discount window can expire within hours",
+        "Regional activation rules may vary by storefront"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "deal-13",
+      "slug": "the-book-of-unwritten-tales-collection-deal13",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "The Book of Unwritten Tales Collection",
@@ -371,11 +531,51 @@
         "Flash discount window can expire within hours",
         "Regional activation rules may vary by storefront"
       ],
-      "hasDetailPage": true
+      "hasDetailPage": false
     },
     {
-      "id": "deal-10",
-      "slug": "one-punch-man-a-hero-nobody-knows-deluxe-edition-deal10",
+      "id": "deal-14",
+      "slug": "the-king-of-fighters-xiv-steam-edition-ultimate-pack-deal14",
+      "category": "deal",
+      "categoryLabel": "Flash Deal",
+      "title": "THE KING OF FIGHTERS XIV STEAM EDITION ULTIMATE PACK",
+      "subtitle": "87% OFF — $11.33 (Reg. $89.99)",
+      "description": "THE KING OF FIGHTERS XIV STEAM EDITION ULTIMATE PACK is currently discounted by 87% down to $11.33 from $89.99. Rating: Verified (0%).",
+      "badge": "-87%",
+      "metricPrimary": "$11.33",
+      "metricSecondary": "Was $89.99",
+      "ratingText": "Positive",
+      "ratingScore": 0,
+      "thumb": "https://sttc.gamersgate.com/images/product/the-king-of-fighters-xiv-steam-edition-ultimate-pack/cover-180-64c2ea.jpg",
+      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=gRLbl9wkgEsrT6jRmgyO3P1RUMud%252FlgxRc0ELm3VhZc%253D&utm_source=autopulse&utm_medium=radar",
+      "partnerLinks": [
+        {
+          "label": "Instant Gaming Price Check",
+          "url": "https://www.instant-gaming.com/en/search/?q=THE%20KING%20OF%20FIGHTERS%20XIV%20STEAM%20EDITION%20ULTIMATE%20PACK&igr=gamer-pulse"
+        },
+        {
+          "label": "G2A Global Key Check",
+          "url": "https://www.g2a.com/search?query=THE%20KING%20OF%20FIGHTERS%20XIV%20STEAM%20EDITION%20ULTIMATE%20PACK&ref=autopulse"
+        },
+        {
+          "label": "Amazon Digital / Gear",
+          "url": "https://www.amazon.com/s?k=THE%20KING%20OF%20FIGHTERS%20XIV%20STEAM%20EDITION%20ULTIMATE%20PACK&tag=autopulse-20"
+        }
+      ],
+      "pros": [
+        "Save 87% ($78.66) compared to retail price",
+        "Verified community score: 0% (Positive)",
+        "Instant digital delivery with global comparison options"
+      ],
+      "cons": [
+        "Flash discount window can expire within hours",
+        "Regional activation rules may vary by storefront"
+      ],
+      "hasDetailPage": false
+    },
+    {
+      "id": "deal-15",
+      "slug": "one-punch-man-a-hero-nobody-knows-deluxe-edition-deal15",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "One Punch Man: A Hero Nobody Knows Deluxe Edition",
@@ -411,11 +611,11 @@
         "Flash discount window can expire within hours",
         "Regional activation rules may vary by storefront"
       ],
-      "hasDetailPage": true
+      "hasDetailPage": false
     },
     {
-      "id": "deal-11",
-      "slug": "one-piece-world-seeker-deluxe-edition-deal11",
+      "id": "deal-16",
+      "slug": "one-piece-world-seeker-deluxe-edition-deal16",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "ONE PIECE World Seeker Deluxe Edition",
@@ -451,11 +651,51 @@
         "Flash discount window can expire within hours",
         "Regional activation rules may vary by storefront"
       ],
-      "hasDetailPage": true
+      "hasDetailPage": false
     },
     {
-      "id": "deal-12",
-      "slug": "code-vein-deluxe-edition-deal12",
+      "id": "deal-17",
+      "slug": "gotham-knights-deluxe-edition-deal17",
+      "category": "deal",
+      "categoryLabel": "Flash Deal",
+      "title": "Gotham Knights Deluxe Edition",
+      "subtitle": "85% OFF — $12.00 (Reg. $79.99)",
+      "description": "Gotham Knights Deluxe Edition is currently discounted by 85% down to $12.00 from $79.99. Rating: Verified (0%).",
+      "badge": "-85%",
+      "metricPrimary": "$12.00",
+      "metricSecondary": "Was $79.99",
+      "ratingText": "Positive",
+      "ratingScore": 0,
+      "thumb": "https://sttc.gamersgate.com/images/product/gotham-knights-deluxe-edition/cover-180-e1de87.jpg",
+      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=%252FWrB6PNeJvOf6mes6S%252B5El0ufoF3%252FZQRG0wXEyDZlKY%253D&utm_source=autopulse&utm_medium=radar",
+      "partnerLinks": [
+        {
+          "label": "Instant Gaming Price Check",
+          "url": "https://www.instant-gaming.com/en/search/?q=Gotham%20Knights%20Deluxe%20Edition&igr=gamer-pulse"
+        },
+        {
+          "label": "G2A Global Key Check",
+          "url": "https://www.g2a.com/search?query=Gotham%20Knights%20Deluxe%20Edition&ref=autopulse"
+        },
+        {
+          "label": "Amazon Digital / Gear",
+          "url": "https://www.amazon.com/s?k=Gotham%20Knights%20Deluxe%20Edition&tag=autopulse-20"
+        }
+      ],
+      "pros": [
+        "Save 85% ($67.99) compared to retail price",
+        "Verified community score: 0% (Positive)",
+        "Instant digital delivery with global comparison options"
+      ],
+      "cons": [
+        "Flash discount window can expire within hours",
+        "Regional activation rules may vary by storefront"
+      ],
+      "hasDetailPage": false
+    },
+    {
+      "id": "deal-18",
+      "slug": "code-vein-deluxe-edition-deal18",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "CODE VEIN Deluxe Edition",
@@ -491,11 +731,11 @@
         "Flash discount window can expire within hours",
         "Regional activation rules may vary by storefront"
       ],
-      "hasDetailPage": true
+      "hasDetailPage": false
     },
     {
-      "id": "deal-13",
-      "slug": "one-punch-man-a-hero-nobody-knows-deluxe-edition-deal13",
+      "id": "deal-19",
+      "slug": "one-punch-man-a-hero-nobody-knows-deluxe-edition-deal19",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "One Punch Man: A Hero Nobody Knows Deluxe Edition",
@@ -534,8 +774,8 @@
       "hasDetailPage": false
     },
     {
-      "id": "deal-14",
-      "slug": "one-piece-world-seeker-deluxe-edition-deal14",
+      "id": "deal-20",
+      "slug": "one-piece-world-seeker-deluxe-edition-deal20",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "ONE PIECE World Seeker Deluxe Edition",
@@ -574,8 +814,8 @@
       "hasDetailPage": false
     },
     {
-      "id": "deal-15",
-      "slug": "middle-earth-the-shadow-bundle-deal15",
+      "id": "deal-21",
+      "slug": "middle-earth-the-shadow-bundle-deal21",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Middle-earth: The Shadow Bundle",
@@ -614,8 +854,8 @@
       "hasDetailPage": false
     },
     {
-      "id": "deal-16",
-      "slug": "neverwinter-nights-enhanced-edition-digital-deluxe-edition-deal16",
+      "id": "deal-22",
+      "slug": "neverwinter-nights-enhanced-edition-digital-deluxe-edition-deal22",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Neverwinter Nights: Enhanced Edition Digital Deluxe Edition",
@@ -654,8 +894,8 @@
       "hasDetailPage": false
     },
     {
-      "id": "deal-17",
-      "slug": "sid-meiers-civilization-vi-anthology-deal17",
+      "id": "deal-23",
+      "slug": "sid-meiers-civilization-vi-anthology-deal23",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Sid Meiers Civilization VI Anthology",
@@ -694,8 +934,8 @@
       "hasDetailPage": false
     },
     {
-      "id": "deal-18",
-      "slug": "synduality-echo-of-ada-deluxe-edition-deal18",
+      "id": "deal-24",
+      "slug": "synduality-echo-of-ada-deluxe-edition-deal24",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "SYNDUALITY: Echo of Ada Deluxe Edition",
@@ -734,263 +974,23 @@
       "hasDetailPage": false
     },
     {
-      "id": "deal-19",
-      "slug": "one-piece-burning-blood-gold-edition-deal19",
-      "category": "deal",
-      "categoryLabel": "Flash Deal",
-      "title": "ONE PIECE BURNING BLOOD GOLD EDITION",
-      "subtitle": "90% OFF — $7.83 (Reg. $74.98)",
-      "description": "ONE PIECE BURNING BLOOD GOLD EDITION is currently discounted by 90% down to $7.83 from $74.98. Rating: Verified (0%).",
-      "badge": "-90%",
-      "metricPrimary": "$7.83",
-      "metricSecondary": "Was $74.98",
-      "ratingText": "Positive",
-      "ratingScore": 0,
-      "thumb": "https://sttc.gamersgate.com/images/product/one-piece-burning-blood-gold-edition/cover-180-1732a9.jpg",
-      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=sO70XwHpkA1x9zU9DsM%252BZZK2y1FqAKKJjb%252FV4RZyHCQ%253D&utm_source=autopulse&utm_medium=radar",
-      "partnerLinks": [
-        {
-          "label": "Instant Gaming Price Check",
-          "url": "https://www.instant-gaming.com/en/search/?q=ONE%20PIECE%20BURNING%20BLOOD%20GOLD%20EDITION&igr=gamer-pulse"
-        },
-        {
-          "label": "G2A Global Key Check",
-          "url": "https://www.g2a.com/search?query=ONE%20PIECE%20BURNING%20BLOOD%20GOLD%20EDITION&ref=autopulse"
-        },
-        {
-          "label": "Amazon Digital / Gear",
-          "url": "https://www.amazon.com/s?k=ONE%20PIECE%20BURNING%20BLOOD%20GOLD%20EDITION&tag=autopulse-20"
-        }
-      ],
-      "pros": [
-        "Save 90% ($67.15) compared to retail price",
-        "Verified community score: 0% (Positive)",
-        "Instant digital delivery with global comparison options"
-      ],
-      "cons": [
-        "Flash discount window can expire within hours",
-        "Regional activation rules may vary by storefront"
-      ],
-      "hasDetailPage": false
-    },
-    {
-      "id": "deal-20",
-      "slug": "synduality-echo-of-ada-ultimate-edition-deal20",
-      "category": "deal",
-      "categoryLabel": "Flash Deal",
-      "title": "SYNDUALITY: Echo of Ada Ultimate Edition",
-      "subtitle": "91% OFF — $8.68 (Reg. $99.99)",
-      "description": "SYNDUALITY: Echo of Ada Ultimate Edition is currently discounted by 91% down to $8.68 from $99.99. Rating: Verified (0%).",
-      "badge": "-91%",
-      "metricPrimary": "$8.68",
-      "metricSecondary": "Was $99.99",
-      "ratingText": "Positive",
-      "ratingScore": 0,
-      "thumb": "https://sttc.gamersgate.com/images/product/synduality-echo-of-ada-ultimate-edition/cover-180-2a0e37.jpg",
-      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=4bi0xPGsE3hMrUaOxuqk%252FWLEm2McwYYd%252B2l2Wz4FRlw%253D&utm_source=autopulse&utm_medium=radar",
-      "partnerLinks": [
-        {
-          "label": "Instant Gaming Price Check",
-          "url": "https://www.instant-gaming.com/en/search/?q=SYNDUALITY%3A%20Echo%20of%20Ada%20Ultimate%20Edition&igr=gamer-pulse"
-        },
-        {
-          "label": "G2A Global Key Check",
-          "url": "https://www.g2a.com/search?query=SYNDUALITY%3A%20Echo%20of%20Ada%20Ultimate%20Edition&ref=autopulse"
-        },
-        {
-          "label": "Amazon Digital / Gear",
-          "url": "https://www.amazon.com/s?k=SYNDUALITY%3A%20Echo%20of%20Ada%20Ultimate%20Edition&tag=autopulse-20"
-        }
-      ],
-      "pros": [
-        "Save 91% ($91.31) compared to retail price",
-        "Verified community score: 0% (Positive)",
-        "Instant digital delivery with global comparison options"
-      ],
-      "cons": [
-        "Flash discount window can expire within hours",
-        "Regional activation rules may vary by storefront"
-      ],
-      "hasDetailPage": false
-    },
-    {
-      "id": "deal-21",
-      "slug": "warhammer-age-of-sigmar-realms-of-ruin-ultimate-edition-deal21",
-      "category": "deal",
-      "categoryLabel": "Flash Deal",
-      "title": "Warhammer Age of Sigmar: Realms of Ruin Ultimate Edition",
-      "subtitle": "84% OFF — $12.25 (Reg. $74.99)",
-      "description": "Warhammer Age of Sigmar: Realms of Ruin Ultimate Edition is currently discounted by 84% down to $12.25 from $74.99. Rating: Verified (0%).",
-      "badge": "-84%",
-      "metricPrimary": "$12.25",
-      "metricSecondary": "Was $74.99",
-      "ratingText": "Positive",
-      "ratingScore": 0,
-      "thumb": "https://sttc.gamersgate.com/images/product/warhammer-age-of-sigmar-realms-of-ruin-ultimate-edition/cover-180-f62047.jpg",
-      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=y7ujahjHzWcqASOz7OUxi2qjKEgmf9vbOXOxobV30mE%253D&utm_source=autopulse&utm_medium=radar",
-      "partnerLinks": [
-        {
-          "label": "Instant Gaming Price Check",
-          "url": "https://www.instant-gaming.com/en/search/?q=Warhammer%20Age%20of%20Sigmar%3A%20Realms%20of%20Ruin%20Ultimate%20Edition&igr=gamer-pulse"
-        },
-        {
-          "label": "G2A Global Key Check",
-          "url": "https://www.g2a.com/search?query=Warhammer%20Age%20of%20Sigmar%3A%20Realms%20of%20Ruin%20Ultimate%20Edition&ref=autopulse"
-        },
-        {
-          "label": "Amazon Digital / Gear",
-          "url": "https://www.amazon.com/s?k=Warhammer%20Age%20of%20Sigmar%3A%20Realms%20of%20Ruin%20Ultimate%20Edition&tag=autopulse-20"
-        }
-      ],
-      "pros": [
-        "Save 84% ($62.74) compared to retail price",
-        "Verified community score: 0% (Positive)",
-        "Instant digital delivery with global comparison options"
-      ],
-      "cons": [
-        "Flash discount window can expire within hours",
-        "Regional activation rules may vary by storefront"
-      ],
-      "hasDetailPage": false
-    },
-    {
-      "id": "deal-22",
-      "slug": "suicide-squad-kill-the-justice-league-digital-deluxe-edition-deal22",
-      "category": "deal",
-      "categoryLabel": "Flash Deal",
-      "title": "Suicide Squad: Kill the Justice League - Digital Deluxe Edition",
-      "subtitle": "96% OFF — $4.38 (Reg. $99.99)",
-      "description": "Suicide Squad: Kill the Justice League - Digital Deluxe Edition is currently discounted by 96% down to $4.38 from $99.99. Rating: Verified (0%).",
-      "badge": "-96%",
-      "metricPrimary": "$4.38",
-      "metricSecondary": "Was $99.99",
-      "ratingText": "Positive",
-      "ratingScore": 0,
-      "thumb": "https://sttc.gamersgate.com/images/product/suicide-squad-kill-the-justice-league-digital-deluxe-edition/cover-180-c29cf2.jpg",
-      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=U2ne5odE6WKyoSROQN8D2OX2aRN8CJrxoFxZ%252BktLaHg%253D&utm_source=autopulse&utm_medium=radar",
-      "partnerLinks": [
-        {
-          "label": "Instant Gaming Price Check",
-          "url": "https://www.instant-gaming.com/en/search/?q=Suicide%20Squad%3A%20Kill%20the%20Justice%20League%20-%20Digital%20Deluxe%20Edition&igr=gamer-pulse"
-        },
-        {
-          "label": "G2A Global Key Check",
-          "url": "https://www.g2a.com/search?query=Suicide%20Squad%3A%20Kill%20the%20Justice%20League%20-%20Digital%20Deluxe%20Edition&ref=autopulse"
-        },
-        {
-          "label": "Amazon Digital / Gear",
-          "url": "https://www.amazon.com/s?k=Suicide%20Squad%3A%20Kill%20the%20Justice%20League%20-%20Digital%20Deluxe%20Edition&tag=autopulse-20"
-        }
-      ],
-      "pros": [
-        "Save 96% ($95.61) compared to retail price",
-        "Verified community score: 0% (Positive)",
-        "Instant digital delivery with global comparison options"
-      ],
-      "cons": [
-        "Flash discount window can expire within hours",
-        "Regional activation rules may vary by storefront"
-      ],
-      "hasDetailPage": false
-    },
-    {
-      "id": "deal-23",
-      "slug": "darksiders-blades-and-whip-franchise-pack-deal23",
-      "category": "deal",
-      "categoryLabel": "Flash Deal",
-      "title": "Darksiders Blades and Whip Franchise Pack",
-      "subtitle": "90% OFF — $7.99 (Reg. $79.99)",
-      "description": "Darksiders Blades and Whip Franchise Pack is currently discounted by 90% down to $7.99 from $79.99. Rating: Verified (0%).",
-      "badge": "-90%",
-      "metricPrimary": "$7.99",
-      "metricSecondary": "Was $79.99",
-      "ratingText": "Positive",
-      "ratingScore": 0,
-      "thumb": "https://sttc.gamersgate.com/images/product/darksiders-blades-whip-franchise-pack/cover-180-1f9c00.jpg",
-      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=jUIksCf7OKL1gDeMjhT%252Fx%252Bi7HWhFLcE2qWzPWrrvzmI%253D&utm_source=autopulse&utm_medium=radar",
-      "partnerLinks": [
-        {
-          "label": "Instant Gaming Price Check",
-          "url": "https://www.instant-gaming.com/en/search/?q=Darksiders%20Blades%20and%20Whip%20Franchise%20Pack&igr=gamer-pulse"
-        },
-        {
-          "label": "G2A Global Key Check",
-          "url": "https://www.g2a.com/search?query=Darksiders%20Blades%20and%20Whip%20Franchise%20Pack&ref=autopulse"
-        },
-        {
-          "label": "Amazon Digital / Gear",
-          "url": "https://www.amazon.com/s?k=Darksiders%20Blades%20and%20Whip%20Franchise%20Pack&tag=autopulse-20"
-        }
-      ],
-      "pros": [
-        "Save 90% ($72.00) compared to retail price",
-        "Verified community score: 0% (Positive)",
-        "Instant digital delivery with global comparison options"
-      ],
-      "cons": [
-        "Flash discount window can expire within hours",
-        "Regional activation rules may vary by storefront"
-      ],
-      "hasDetailPage": false
-    },
-    {
-      "id": "deal-24",
-      "slug": "rims-racing-ultimate-edition-deal24",
-      "category": "deal",
-      "categoryLabel": "Flash Deal",
-      "title": "Rims Racing : Ultimate Edition",
-      "subtitle": "95% OFF — $3.48 (Reg. $69.51)",
-      "description": "Rims Racing : Ultimate Edition is currently discounted by 95% down to $3.48 from $69.51. Rating: Verified (0%).",
-      "badge": "-95%",
-      "metricPrimary": "$3.48",
-      "metricSecondary": "Was $69.51",
-      "ratingText": "Positive",
-      "ratingScore": 0,
-      "thumb": "https://images.greenmangaming.com/e1cdac10807b4dd78337834ab4ca1837/a21ed18dfb334b8481276f4d5a4a538b.jpg",
-      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=pL0ycMYPaE%252BwgqKKjSfUcEa3U1w8H9Zg6ao93asq7g0%253D&utm_source=autopulse&utm_medium=radar",
-      "partnerLinks": [
-        {
-          "label": "Instant Gaming Price Check",
-          "url": "https://www.instant-gaming.com/en/search/?q=Rims%20Racing%20%3A%20Ultimate%20Edition&igr=gamer-pulse"
-        },
-        {
-          "label": "G2A Global Key Check",
-          "url": "https://www.g2a.com/search?query=Rims%20Racing%20%3A%20Ultimate%20Edition&ref=autopulse"
-        },
-        {
-          "label": "Amazon Digital / Gear",
-          "url": "https://www.amazon.com/s?k=Rims%20Racing%20%3A%20Ultimate%20Edition&tag=autopulse-20"
-        }
-      ],
-      "pros": [
-        "Save 95% ($66.03) compared to retail price",
-        "Verified community score: 0% (Positive)",
-        "Instant digital delivery with global comparison options"
-      ],
-      "cons": [
-        "Flash discount window can expire within hours",
-        "Regional activation rules may vary by storefront"
-      ],
-      "hasDetailPage": false
-    },
-    {
       "id": "ai-1",
-      "slug": "pingdotgg-t3code-ai1",
+      "slug": "openclaw-openclaw-ai1",
       "category": "ai",
       "categoryLabel": "GitHub AI",
-      "title": "pingdotgg/t3code",
-      "subtitle": "GitHub AI • TypeScript • 83,775 signals",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "badge": "★ 83,775",
+      "title": "openclaw/openclaw",
+      "subtitle": "GitHub AI • TypeScript • 395,449 signals",
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "badge": "★ 395,449",
       "metricPrimary": "TypeScript",
-      "metricSecondary": "83,775 Stars/Reactions",
+      "metricSecondary": "395,449 Stars/Reactions",
       "ratingText": "GitHub AI",
-      "ratingScore": 83775,
+      "ratingScore": 395449,
       "thumb": "",
-      "outboundUrl": "https://github.com/pingdotgg/t3code?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://github.com/openclaw/openclaw?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (83,775 stars/reactions)",
+        "Active community traction (395,449 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1002,22 +1002,22 @@
     },
     {
       "id": "ai-2",
-      "slug": "heygen-com-hyperframes-ai2",
+      "slug": "qwenlm-qwen-code-ai2",
       "category": "ai",
       "categoryLabel": "GitHub AI",
-      "title": "heygen-com/hyperframes",
-      "subtitle": "GitHub AI • TypeScript • 92,610 signals",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "badge": "★ 92,610",
+      "title": "QwenLM/qwen-code",
+      "subtitle": "GitHub AI • TypeScript • 31,046 signals",
+      "description": "An open-source AI coding agent that lives in your terminal.",
+      "badge": "★ 31,046",
       "metricPrimary": "TypeScript",
-      "metricSecondary": "92,610 Stars/Reactions",
+      "metricSecondary": "31,046 Stars/Reactions",
       "ratingText": "GitHub AI",
-      "ratingScore": 92610,
+      "ratingScore": 31046,
       "thumb": "",
-      "outboundUrl": "https://github.com/heygen-com/hyperframes?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://github.com/QwenLM/qwen-code?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (92,610 stars/reactions)",
+        "Active community traction (31,046 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1029,22 +1029,22 @@
     },
     {
       "id": "ai-3",
-      "slug": "openclaw-openclaw-ai3",
+      "slug": "nousresearch-hermes-agent-ai3",
       "category": "ai",
       "categoryLabel": "GitHub AI",
-      "title": "openclaw/openclaw",
-      "subtitle": "GitHub AI • TypeScript • 395,436 signals",
-      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "badge": "★ 395,436",
-      "metricPrimary": "TypeScript",
-      "metricSecondary": "395,436 Stars/Reactions",
+      "title": "NousResearch/hermes-agent",
+      "subtitle": "GitHub AI • Python • 267,098 signals",
+      "description": "The agent that grows with you",
+      "badge": "★ 267,098",
+      "metricPrimary": "Python",
+      "metricSecondary": "267,098 Stars/Reactions",
       "ratingText": "GitHub AI",
-      "ratingScore": 395436,
+      "ratingScore": 267098,
       "thumb": "",
-      "outboundUrl": "https://github.com/openclaw/openclaw?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://github.com/NousResearch/hermes-agent?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (395,436 stars/reactions)",
+        "Active community traction (267,098 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1056,22 +1056,22 @@
     },
     {
       "id": "ai-4",
-      "slug": "morluto-rea-ai4",
+      "slug": "pingdotgg-t3code-ai4",
       "category": "ai",
       "categoryLabel": "GitHub AI",
-      "title": "morluto/rea",
-      "subtitle": "GitHub AI • TypeScript • 483,199 signals",
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "badge": "★ 483,199",
+      "title": "pingdotgg/t3code",
+      "subtitle": "GitHub AI • TypeScript • 84,322 signals",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "badge": "★ 84,322",
       "metricPrimary": "TypeScript",
-      "metricSecondary": "483,199 Stars/Reactions",
+      "metricSecondary": "84,322 Stars/Reactions",
       "ratingText": "GitHub AI",
-      "ratingScore": 483199,
+      "ratingScore": 84322,
       "thumb": "",
-      "outboundUrl": "https://github.com/morluto/rea?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://github.com/pingdotgg/t3code?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (483,199 stars/reactions)",
+        "Active community traction (84,322 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1083,22 +1083,22 @@
     },
     {
       "id": "ai-5",
-      "slug": "nteract-semiotic-ai5",
+      "slug": "heygen-com-hyperframes-ai5",
       "category": "ai",
       "categoryLabel": "GitHub AI",
-      "title": "nteract/semiotic",
-      "subtitle": "GitHub AI • TypeScript • 2,719 signals",
-      "description": "React data visualization library for streaming, networks, and AI-assisted development",
-      "badge": "★ 2,719",
+      "title": "heygen-com/hyperframes",
+      "subtitle": "GitHub AI • TypeScript • 92,919 signals",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "badge": "★ 92,919",
       "metricPrimary": "TypeScript",
-      "metricSecondary": "2,719 Stars/Reactions",
+      "metricSecondary": "92,919 Stars/Reactions",
       "ratingText": "GitHub AI",
-      "ratingScore": 2719,
+      "ratingScore": 92919,
       "thumb": "",
-      "outboundUrl": "https://github.com/nteract/semiotic?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://github.com/heygen-com/hyperframes?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (2,719 stars/reactions)",
+        "Active community traction (92,919 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1110,22 +1110,22 @@
     },
     {
       "id": "ai-6",
-      "slug": "qixing-jk-all-api-hub-ai6",
+      "slug": "morluto-rea-ai6",
       "category": "ai",
       "categoryLabel": "GitHub AI",
-      "title": "qixing-jk/all-api-hub",
-      "subtitle": "GitHub AI • TypeScript • 5,094 signals",
-      "description": "All-in-one New-API/Sub2API account hub: balance/usage dashboard, auto check-in, one-click keys, price comparison, health checks, plus advanced channel management | 一站式 New-API/Sub2API 等中转站账号管理：余额/用量看板、自动签到、密钥一键使用、价格对比、可用性测试，另提供高级渠道管理",
-      "badge": "★ 5,094",
+      "title": "morluto/rea",
+      "subtitle": "GitHub AI • TypeScript • 483,819 signals",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "badge": "★ 483,819",
       "metricPrimary": "TypeScript",
-      "metricSecondary": "5,094 Stars/Reactions",
+      "metricSecondary": "483,819 Stars/Reactions",
       "ratingText": "GitHub AI",
-      "ratingScore": 5094,
+      "ratingScore": 483819,
       "thumb": "",
-      "outboundUrl": "https://github.com/qixing-jk/all-api-hub?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://github.com/morluto/rea?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (5,094 stars/reactions)",
+        "Active community traction (483,819 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1137,22 +1137,22 @@
     },
     {
       "id": "ai-7",
-      "slug": "speedyapply-2027-ai-college-jobs-ai7",
+      "slug": "agentscope-ai-agentscope-java-ai7",
       "category": "ai",
       "categoryLabel": "GitHub AI",
-      "title": "speedyapply/2027-AI-College-Jobs",
-      "subtitle": "GitHub AI • AI / Multi • 6,677 signals",
-      "description": "2027 AI/ML internship & new graduate job list updated daily",
-      "badge": "★ 6,677",
-      "metricPrimary": "AI / Multi",
-      "metricSecondary": "6,677 Stars/Reactions",
+      "title": "agentscope-ai/agentscope-java",
+      "subtitle": "GitHub AI • Java • 6,525 signals",
+      "description": "Build distributed, production-grade, long-running agents.",
+      "badge": "★ 6,525",
+      "metricPrimary": "Java",
+      "metricSecondary": "6,525 Stars/Reactions",
       "ratingText": "GitHub AI",
-      "ratingScore": 6677,
+      "ratingScore": 6525,
       "thumb": "",
-      "outboundUrl": "https://github.com/speedyapply/2027-AI-College-Jobs?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://github.com/agentscope-ai/agentscope-java?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (6,677 stars/reactions)",
+        "Active community traction (6,525 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1164,22 +1164,22 @@
     },
     {
       "id": "ai-8",
-      "slug": "nousresearch-hermes-agent-ai8",
+      "slug": "rlaope-oh-my-hermes-ai8",
       "category": "ai",
       "categoryLabel": "GitHub AI",
-      "title": "NousResearch/hermes-agent",
-      "subtitle": "GitHub AI • Python • 266,989 signals",
-      "description": "The agent that grows with you",
-      "badge": "★ 266,989",
+      "title": "rlaope/oh-my-hermes",
+      "subtitle": "GitHub AI • Python • 6,215 signals",
+      "description": "⚚ The ultrawork agent with AI coworkers wired into you",
+      "badge": "★ 6,215",
       "metricPrimary": "Python",
-      "metricSecondary": "266,989 Stars/Reactions",
+      "metricSecondary": "6,215 Stars/Reactions",
       "ratingText": "GitHub AI",
-      "ratingScore": 266989,
+      "ratingScore": 6215,
       "thumb": "",
-      "outboundUrl": "https://github.com/NousResearch/hermes-agent?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://github.com/rlaope/oh-my-hermes?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (266,989 stars/reactions)",
+        "Active community traction (6,215 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1191,22 +1191,22 @@
     },
     {
       "id": "ai-9",
-      "slug": "librechat-ai-librechat-ai9",
+      "slug": "n8n-io-n8n-ai9",
       "category": "ai",
       "categoryLabel": "GitHub AI",
-      "title": "LibreChat-AI/LibreChat",
-      "subtitle": "GitHub AI • TypeScript • 47,645 signals",
-      "description": "Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active",
-      "badge": "★ 47,645",
+      "title": "n8n-io/n8n",
+      "subtitle": "GitHub AI • TypeScript • 212,525 signals",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "badge": "★ 212,525",
       "metricPrimary": "TypeScript",
-      "metricSecondary": "47,645 Stars/Reactions",
+      "metricSecondary": "212,525 Stars/Reactions",
       "ratingText": "GitHub AI",
-      "ratingScore": 47645,
+      "ratingScore": 212525,
       "thumb": "",
-      "outboundUrl": "https://github.com/LibreChat-AI/LibreChat?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://github.com/n8n-io/n8n?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (47,645 stars/reactions)",
+        "Active community traction (212,525 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1218,22 +1218,22 @@
     },
     {
       "id": "ai-10",
-      "slug": "mudler-localai-ai10",
+      "slug": "kagent-dev-kagent-ai10",
       "category": "ai",
       "categoryLabel": "GitHub AI",
-      "title": "mudler/LocalAI",
-      "subtitle": "GitHub AI • Go • 50,613 signals",
-      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-      "badge": "★ 50,613",
+      "title": "kagent-dev/kagent",
+      "subtitle": "GitHub AI • Go • 4,584 signals",
+      "description": "Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord",
+      "badge": "★ 4,584",
       "metricPrimary": "Go",
-      "metricSecondary": "50,613 Stars/Reactions",
+      "metricSecondary": "4,584 Stars/Reactions",
       "ratingText": "GitHub AI",
-      "ratingScore": 50613,
+      "ratingScore": 4584,
       "thumb": "",
-      "outboundUrl": "https://github.com/mudler/LocalAI?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://github.com/kagent-dev/kagent?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (50,613 stars/reactions)",
+        "Active community traction (4,584 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1245,22 +1245,22 @@
     },
     {
       "id": "ai-11",
-      "slug": "unslothai-unsloth-ai11",
+      "slug": "langgenius-dify-ai11",
       "category": "ai",
       "categoryLabel": "GitHub AI",
-      "title": "unslothai/unsloth",
-      "subtitle": "GitHub AI • Python • 80,496 signals",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "badge": "★ 80,496",
+      "title": "langgenius/dify",
+      "subtitle": "GitHub AI • Python • 162,135 signals",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "badge": "★ 162,135",
       "metricPrimary": "Python",
-      "metricSecondary": "80,496 Stars/Reactions",
+      "metricSecondary": "162,135 Stars/Reactions",
       "ratingText": "GitHub AI",
-      "ratingScore": 80496,
+      "ratingScore": 162135,
       "thumb": "",
-      "outboundUrl": "https://github.com/unslothai/unsloth?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://github.com/langgenius/dify?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (80,496 stars/reactions)",
+        "Active community traction (162,135 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1272,22 +1272,22 @@
     },
     {
       "id": "ai-12",
-      "slug": "facefusion-facefusion-ai12",
+      "slug": "electerm-electerm-ai12",
       "category": "ai",
       "categoryLabel": "GitHub AI",
-      "title": "facefusion/facefusion",
-      "subtitle": "GitHub AI • Python • 30,876 signals",
-      "description": "Industry leading face manipulation platform",
-      "badge": "★ 30,876",
-      "metricPrimary": "Python",
-      "metricSecondary": "30,876 Stars/Reactions",
+      "title": "electerm/electerm",
+      "subtitle": "GitHub AI • JavaScript • 15,742 signals",
+      "description": "Free and open-sourced terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Android, HarmonyOS, iOS)",
+      "badge": "★ 15,742",
+      "metricPrimary": "JavaScript",
+      "metricSecondary": "15,742 Stars/Reactions",
       "ratingText": "GitHub AI",
-      "ratingScore": 30876,
+      "ratingScore": 15742,
       "thumb": "",
-      "outboundUrl": "https://github.com/facefusion/facefusion?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://github.com/electerm/electerm?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (30,876 stars/reactions)",
+        "Active community traction (15,742 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1299,22 +1299,22 @@
     },
     {
       "id": "ai-13",
-      "slug": "thedotmack-claude-mem-ai13",
+      "slug": "mastra-ai-mastra-ai13",
       "category": "ai",
       "categoryLabel": "GitHub AI",
-      "title": "thedotmack/claude-mem",
-      "subtitle": "GitHub AI • TypeScript • 120,634 signals",
-      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-      "badge": "★ 120,634",
+      "title": "mastra-ai/mastra",
+      "subtitle": "GitHub AI • TypeScript • 29,912 signals",
+      "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+      "badge": "★ 29,912",
       "metricPrimary": "TypeScript",
-      "metricSecondary": "120,634 Stars/Reactions",
+      "metricSecondary": "29,912 Stars/Reactions",
       "ratingText": "GitHub AI",
-      "ratingScore": 120634,
+      "ratingScore": 29912,
       "thumb": "",
-      "outboundUrl": "https://github.com/thedotmack/claude-mem?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://github.com/mastra-ai/mastra?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (120,634 stars/reactions)",
+        "Active community traction (29,912 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1326,22 +1326,22 @@
     },
     {
       "id": "ai-14",
-      "slug": "taylorwilsdon-google-workspace-mcp-ai14",
+      "slug": "nanmicoder-cc-haha-ai14",
       "category": "ai",
       "categoryLabel": "GitHub AI",
-      "title": "taylorwilsdon/google_workspace_mcp",
-      "subtitle": "GitHub AI • Python • 3,601 signals",
-      "description": "Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool",
-      "badge": "★ 3,601",
-      "metricPrimary": "Python",
-      "metricSecondary": "3,601 Stars/Reactions",
+      "title": "NanmiCoder/cc-haha",
+      "subtitle": "GitHub AI • TypeScript • 15,649 signals",
+      "description": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs, skills marketplace, multi-model, Computer Use, task-aware desktop pets; remote via WeChat, Feishu, DingTalk, Telegram, WhatsApp & H5.",
+      "badge": "★ 15,649",
+      "metricPrimary": "TypeScript",
+      "metricSecondary": "15,649 Stars/Reactions",
       "ratingText": "GitHub AI",
-      "ratingScore": 3601,
+      "ratingScore": 15649,
       "thumb": "",
-      "outboundUrl": "https://github.com/taylorwilsdon/google_workspace_mcp?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://github.com/NanmiCoder/cc-haha?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (3,601 stars/reactions)",
+        "Active community traction (15,649 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1353,22 +1353,22 @@
     },
     {
       "id": "ai-15",
-      "slug": "the-vibe-company-quivr-ai15",
+      "slug": "koala73-worldmonitor-ai15",
       "category": "ai",
       "categoryLabel": "GitHub AI",
-      "title": "The-Vibe-Company/quivr",
-      "subtitle": "GitHub AI • Go • 39,665 signals",
-      "description": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.",
-      "badge": "★ 39,665",
-      "metricPrimary": "Go",
-      "metricSecondary": "39,665 Stars/Reactions",
+      "title": "koala73/worldmonitor",
+      "subtitle": "GitHub AI • TypeScript • 91,338 signals",
+      "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+      "badge": "★ 91,338",
+      "metricPrimary": "TypeScript",
+      "metricSecondary": "91,338 Stars/Reactions",
       "ratingText": "GitHub AI",
-      "ratingScore": 39665,
+      "ratingScore": 91338,
       "thumb": "",
-      "outboundUrl": "https://github.com/The-Vibe-Company/quivr?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://github.com/koala73/worldmonitor?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (39,665 stars/reactions)",
+        "Active community traction (91,338 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1384,18 +1384,18 @@
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "Nostalgia and the AI Productivity Paradox",
-      "subtitle": "Dev.to AI • ai, productivity • 108 signals",
+      "subtitle": "Dev.to AI • ai, productivity • 112 signals",
       "description": "There is something strangely nostalgic about November 2026.  GTA VI has finally arrived after 13...",
-      "badge": "♥ 108",
+      "badge": "♥ 112",
       "metricPrimary": "ai, productivity",
-      "metricSecondary": "108 Stars/Reactions",
+      "metricSecondary": "112 Stars/Reactions",
       "ratingText": "Dev.to AI",
-      "ratingScore": 108,
+      "ratingScore": 112,
       "thumb": "",
       "outboundUrl": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (108 stars/reactions)",
+        "Active community traction (112 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1411,18 +1411,18 @@
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "I Built AI Test Automation. Today, I Went Back to Manual Testing.",
-      "subtitle": "Dev.to AI • discuss, testing • 106 signals",
+      "subtitle": "Dev.to AI • discuss, testing • 108 signals",
       "description": "Today, I manually tested a project.  It doesn't sound like anything special.  After all, I've been...",
-      "badge": "♥ 106",
+      "badge": "♥ 108",
       "metricPrimary": "discuss, testing",
-      "metricSecondary": "106 Stars/Reactions",
+      "metricSecondary": "108 Stars/Reactions",
       "ratingText": "Dev.to AI",
-      "ratingScore": 106,
+      "ratingScore": 108,
       "thumb": "",
       "outboundUrl": "https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (106 stars/reactions)",
+        "Active community traction (108 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1438,18 +1438,18 @@
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "On reviewing AI-generated code",
-      "subtitle": "Dev.to AI • ai, codereview • 40 signals",
+      "subtitle": "Dev.to AI • ai, codereview • 41 signals",
       "description": "I see a lot of posts from developers who insist on reviewing every single line of code that AI agents...",
-      "badge": "♥ 40",
+      "badge": "♥ 41",
       "metricPrimary": "ai, codereview",
-      "metricSecondary": "40 Stars/Reactions",
+      "metricSecondary": "41 Stars/Reactions",
       "ratingText": "Dev.to AI",
-      "ratingScore": 40,
+      "ratingScore": 41,
       "thumb": "",
       "outboundUrl": "https://dev.to/nfrankel/on-reviewing-ai-generated-code-3olj?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (40 stars/reactions)",
+        "Active community traction (41 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1465,18 +1465,18 @@
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "Lazy Senior Dev Mode Made My App Smaller. Was It Better?",
-      "subtitle": "Dev.to AI • ai, webdev • 87 signals",
+      "subtitle": "Dev.to AI • ai, webdev • 88 signals",
       "description": "Raise your hand if you've been curious about Ponytail. 🙋 Same spec, same model, same prompt. One...",
-      "badge": "♥ 87",
+      "badge": "♥ 88",
       "metricPrimary": "ai, webdev",
-      "metricSecondary": "87 Stars/Reactions",
+      "metricSecondary": "88 Stars/Reactions",
       "ratingText": "Dev.to AI",
-      "ratingScore": 87,
+      "ratingScore": 88,
       "thumb": "",
       "outboundUrl": "https://dev.to/necoz/lazy-senior-dev-mode-made-my-app-smaller-was-it-better-90i?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (87 stars/reactions)",
+        "Active community traction (88 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1546,18 +1546,18 @@
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "Stop AI Agents Acting on Bluffs? A Strands Decider 2B Tool Gate Test",
-      "subtitle": "Dev.to AI • ai, aws • 48 signals",
+      "subtitle": "Dev.to AI • ai, aws • 49 signals",
       "description": "I tested Strands Decider 2B as an AI agent tool gate on 16 refund cases against Nova Pro as a judge: accuracy, thresholds, injection, latency, cost.",
-      "badge": "♥ 48",
+      "badge": "♥ 49",
       "metricPrimary": "ai, aws",
-      "metricSecondary": "48 Stars/Reactions",
+      "metricSecondary": "49 Stars/Reactions",
       "ratingText": "Dev.to AI",
-      "ratingScore": 48,
+      "ratingScore": 49,
       "thumb": "",
       "outboundUrl": "https://dev.to/aws-builders/stop-ai-agents-acting-on-bluffs-a-strands-decider-2b-tool-gate-test-5004?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (48 stars/reactions)",
+        "Active community traction (49 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1600,18 +1600,18 @@
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "How I built my own OS",
-      "subtitle": "Dev.to AI • ai, linux • 43 signals",
+      "subtitle": "Dev.to AI • ai, linux • 48 signals",
       "description": "I run my own operating system now. Not a fork with a new wallpaper and a different logo in the...",
-      "badge": "♥ 43",
+      "badge": "♥ 48",
       "metricPrimary": "ai, linux",
-      "metricSecondary": "43 Stars/Reactions",
+      "metricSecondary": "48 Stars/Reactions",
       "ratingText": "Dev.to AI",
-      "ratingScore": 43,
+      "ratingScore": 48,
       "thumb": "",
       "outboundUrl": "https://dev.to/cloudwerx/how-i-built-my-own-os-942?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (43 stars/reactions)",
+        "Active community traction (48 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1627,18 +1627,18 @@
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "8 Best MCP Gateways",
-      "subtitle": "Dev.to AI • ai, programming • 50 signals",
+      "subtitle": "Dev.to AI • ai, programming • 51 signals",
       "description": "Connecting one agent to one MCP server is easy. You paste a URL, approve a prompt, and the agent...",
-      "badge": "♥ 50",
+      "badge": "♥ 51",
       "metricPrimary": "ai, programming",
-      "metricSecondary": "50 Stars/Reactions",
+      "metricSecondary": "51 Stars/Reactions",
       "ratingText": "Dev.to AI",
-      "ratingScore": 50,
+      "ratingScore": 51,
       "thumb": "",
       "outboundUrl": "https://dev.to/varshithvhegde/8-best-mcp-gateways-4ddf?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (50 stars/reactions)",
+        "Active community traction (51 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1650,22 +1650,22 @@
     },
     {
       "id": "ai-26",
-      "slug": "what-if-every-ai-model-was-a-pok-mon-i-built-it-ai26",
+      "slug": "before-you-trust-the-canary-plant-a-bug-ai26",
       "category": "ai",
       "categoryLabel": "Dev.to AI",
-      "title": "What If Every AI Model Was a Pokémon? I Built It.",
-      "subtitle": "Dev.to AI • ai, showdev • 29 signals",
-      "description": "Every week, there's a new AI model.  GPT, Claude, Gemini, DeepSeek... and then comes Pro, Flash,...",
-      "badge": "♥ 29",
-      "metricPrimary": "ai, showdev",
-      "metricSecondary": "29 Stars/Reactions",
+      "title": "Before You Trust the Canary, Plant a Bug",
+      "subtitle": "Dev.to AI • ai, testing • 24 signals",
+      "description": "Part 2 of The Art of the Canary in the Age of AI. Still no new agent results. This one is...",
+      "badge": "♥ 24",
+      "metricPrimary": "ai, testing",
+      "metricSecondary": "24 Stars/Reactions",
       "ratingText": "Dev.to AI",
-      "ratingScore": 29,
+      "ratingScore": 24,
       "thumb": "",
-      "outboundUrl": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://dev.to/copyleftdev/before-you-trust-the-canary-plant-a-bug-1k5a?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (29 stars/reactions)",
+        "Active community traction (24 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1681,18 +1681,18 @@
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
-      "subtitle": "Dev.to AI • ai, programming • 20 signals",
+      "subtitle": "Dev.to AI • ai, programming • 21 signals",
       "description": "Why we don't code by majority vote, opening our 375-ticket empirical ledger (including what broke), Barry Boehm's $1 : $500 : $25,000 token defect curve, the 4-Layer Verification Stack that lets you ship languages you despise, and how four Dart scars caught a live bug in a Python flight recorder.",
-      "badge": "♥ 20",
+      "badge": "♥ 21",
       "metricPrimary": "ai, programming",
-      "metricSecondary": "20 Stars/Reactions",
+      "metricSecondary": "21 Stars/Reactions",
       "ratingText": "Dev.to AI",
-      "ratingScore": 20,
+      "ratingScore": 21,
       "thumb": "",
       "outboundUrl": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (20 stars/reactions)",
+        "Active community traction (21 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1704,23 +1704,23 @@
     },
     {
       "id": "job-1",
-      "slug": "senior-delivery-lead-dach-camunda-job1",
+      "slug": "werkstudent-affiliate-marketing-partner-management-m-w-d-nature--job1",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "Senior Delivery Lead - DACH",
-      "subtitle": "Camunda • Remote (Remote)",
-      "description": "Hiring at Camunda (Remote (Remote)). Skills & tags: Customer Success.",
+      "title": "Werkstudent Affiliate Marketing & Partner Management (m/w/d)",
+      "subtitle": "Nature Heart NEM GmbH • Remote (Nidderau)",
+      "description": "Hiring at Nature Heart NEM GmbH (Remote (Nidderau)). Skills & tags: Remote, Online Marketing.",
       "badge": "REMOTE",
-      "metricPrimary": "Camunda",
-      "metricSecondary": "Remote (Remote)",
-      "ratingText": "Customer Success",
+      "metricPrimary": "Nature Heart NEM GmbH",
+      "metricSecondary": "Remote (Nidderau)",
+      "ratingText": "Remote • Online Marketing",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-delivery-lead-dach-220954?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/werkstudent-affiliate-marketing-partner-management-nidderau-345047?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at Camunda",
-        "Tagged stack: Customer Success",
+        "Direct application listing at Nature Heart NEM GmbH",
+        "Tagged stack: Remote, Online Marketing",
         "Updated automatically every 6 hours"
       ],
       "cons": [
@@ -1731,23 +1731,23 @@
     },
     {
       "id": "job-2",
-      "slug": "enterprise-account-executive-iii-uae-camunda-job2",
+      "slug": "influencer-marketing-manager-m-w-d-nature-heart-nem-gmbh-job2",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "Enterprise Account Executive III - UAE",
-      "subtitle": "Camunda • Remote (Remote)",
-      "description": "Hiring at Camunda (Remote (Remote)). Skills & tags: Sales.",
+      "title": "Influencer Marketing Manager (m/w/d)",
+      "subtitle": "Nature Heart NEM GmbH • Remote (Nidderau)",
+      "description": "Hiring at Nature Heart NEM GmbH (Remote (Nidderau)). Skills & tags: Remote, Social Media Manager.",
       "badge": "REMOTE",
-      "metricPrimary": "Camunda",
-      "metricSecondary": "Remote (Remote)",
-      "ratingText": "Sales",
+      "metricPrimary": "Nature Heart NEM GmbH",
+      "metricSecondary": "Remote (Nidderau)",
+      "ratingText": "Remote • Social Media Manager",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-iii-uae-403434?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/influencer-marketing-manager-nidderau-398368?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at Camunda",
-        "Tagged stack: Sales",
+        "Direct application listing at Nature Heart NEM GmbH",
+        "Tagged stack: Remote, Social Media Manager",
         "Updated automatically every 6 hours"
       ],
       "cons": [
@@ -1758,23 +1758,23 @@
     },
     {
       "id": "job-3",
-      "slug": "senior-conversational-ai-engineer-gn-voice-chat-agents-projekt-3-job3",
+      "slug": "technical-product-owner-matrix-m-f-d-famedly-gmbh-job3",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "Senior Conversational AI Engineer (gn) - Voice & Chat Agents",
-      "subtitle": "Projekt 3T GmbH • Remote (Berlin)",
-      "description": "Hiring at Projekt 3T GmbH (Remote (Berlin)). Skills & tags: Remote, Data Scientist.",
+      "title": "Technical Product Owner Matrix (m/f/d)",
+      "subtitle": "Famedly GmbH • Remote (Berlin)",
+      "description": "Hiring at Famedly GmbH (Remote (Berlin)). Skills & tags: Remote, Product Management.",
       "badge": "REMOTE",
-      "metricPrimary": "Projekt 3T GmbH",
+      "metricPrimary": "Famedly GmbH",
       "metricSecondary": "Remote (Berlin)",
-      "ratingText": "Remote • Data Scientist",
+      "ratingText": "Remote • Product Management",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/projekt-3t-gmbh/senior-conversational-ai-engineer-gn-voice-chat-agents-berlin-218149?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/famedly-gmbh/technical-product-owner-matrix-berlin-12108?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at Projekt 3T GmbH",
-        "Tagged stack: Remote, Data Scientist",
+        "Direct application listing at Famedly GmbH",
+        "Tagged stack: Remote, Product Management",
         "Updated automatically every 6 hours"
       ],
       "cons": [
@@ -1785,23 +1785,23 @@
     },
     {
       "id": "job-4",
-      "slug": "vertriebsdirektor-senior-sales-manager-w-m-d-im-bereich-factorin-job4",
+      "slug": "product-manager-healthcare-m-w-d-famedly-gmbh-job4",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "Vertriebsdirektor / Senior Sales Manager (w/m/d) im Bereich Factoring",
-      "subtitle": "V-HEAL GmbH • Remote (Berlin)",
-      "description": "Hiring at V-HEAL GmbH (Remote (Berlin)). Skills & tags: Remote, Private Banking.",
+      "title": "Product Manager Healthcare (m/w/d)",
+      "subtitle": "Famedly GmbH • Remote (Berlin)",
+      "description": "Hiring at Famedly GmbH (Remote (Berlin)). Skills & tags: Remote, Product Management.",
       "badge": "REMOTE",
-      "metricPrimary": "V-HEAL GmbH",
+      "metricPrimary": "Famedly GmbH",
       "metricSecondary": "Remote (Berlin)",
-      "ratingText": "Remote • Private Banking",
+      "ratingText": "Remote • Product Management",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/v-heal-gmbh/vertriebsdirektor-senior-sales-manager-im-bereich-factoring-berlin-124740?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/famedly-gmbh/product-manager-healthcare-berlin-225972?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at V-HEAL GmbH",
-        "Tagged stack: Remote, Private Banking",
+        "Direct application listing at Famedly GmbH",
+        "Tagged stack: Remote, Product Management",
         "Updated automatically every 6 hours"
       ],
       "cons": [
@@ -1812,23 +1812,23 @@
     },
     {
       "id": "job-5",
-      "slug": "chief-operating-officer-coo-m-w-d-weiler-consult-gmbh-job5",
+      "slug": "abschlussarbeit-zur-wertstromanalyse-in-der-medienbranche-analys-job5",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "Chief Operating Officer (COO) (m/w/d)",
-      "subtitle": "Weiler Consult GmbH • Remote (Berlin)",
-      "description": "Hiring at Weiler Consult GmbH (Remote (Berlin)). Skills & tags: Remote, Directors, Chief Executives.",
+      "title": "Abschlussarbeit zur Wertstromanalyse in der Medienbranche Analysiere die Medienbranche von morgen",
+      "subtitle": "Qvest Group GmbH • Remote (Peterborough)",
+      "description": "Hiring at Qvest Group GmbH (Remote (Peterborough)). Skills & tags: Remote, Business Consulting.",
       "badge": "REMOTE",
-      "metricPrimary": "Weiler Consult GmbH",
-      "metricSecondary": "Remote (Berlin)",
-      "ratingText": "Remote • Directors • Chief Executives",
+      "metricPrimary": "Qvest Group GmbH",
+      "metricSecondary": "Remote (Peterborough)",
+      "ratingText": "Remote • Business Consulting",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/weiler-consult-gmbh/chief-operating-officer-coo-berlin-78152?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.co.uk/jobs/companies/qvest-group-gmbh/abschlussarbeit-zur-wertstromanalyse-in-der-medienbranche-analysiere-die-medienbranche-von-morgen-peterborough-208365?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at Weiler Consult GmbH",
-        "Tagged stack: Remote, Directors, Chief Executives",
+        "Direct application listing at Qvest Group GmbH",
+        "Tagged stack: Remote, Business Consulting",
         "Updated automatically every 6 hours"
       ],
       "cons": [
@@ -1839,23 +1839,23 @@
     },
     {
       "id": "job-6",
-      "slug": "data-business-analyst-agrarberatung-m-w-d-claudius-wurth-agrarbe-job6",
+      "slug": "api-advocate-schemeserve-limited-job6",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "Data & Business Analyst – Agrarberatung (m/w/d)",
-      "subtitle": "Claudius Wurth Agrarberatung • Remote (Berlin)",
-      "description": "Hiring at Claudius Wurth Agrarberatung (Remote (Berlin)). Skills & tags: Remote, Business Analyst.",
+      "title": "API Advocate",
+      "subtitle": "SchemeServe Limited • Remote (Chelmsford)",
+      "description": "Hiring at SchemeServe Limited (Remote (Chelmsford)). Skills & tags: Remote, Customer Service.",
       "badge": "REMOTE",
-      "metricPrimary": "Claudius Wurth Agrarberatung",
-      "metricSecondary": "Remote (Berlin)",
-      "ratingText": "Remote • Business Analyst",
+      "metricPrimary": "SchemeServe Limited",
+      "metricSecondary": "Remote (Chelmsford)",
+      "ratingText": "Remote • Customer Service",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/claudius-wurth-agrarberatung/data-business-analyst-agrarberatung-berlin-241671?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.co.uk/jobs/companies/schemeserve-limited/api-advocate-chelmsford-24373?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at Claudius Wurth Agrarberatung",
-        "Tagged stack: Remote, Business Analyst",
+        "Direct application listing at SchemeServe Limited",
+        "Tagged stack: Remote, Customer Service",
         "Updated automatically every 6 hours"
       ],
       "cons": [
@@ -1866,23 +1866,23 @@
     },
     {
       "id": "job-7",
-      "slug": "ai-solution-architect-m-w-d-virtual7-gmbh-job7",
+      "slug": "telefonist-in-st-publius-corporate-services-limited-job7",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "AI Solution Architect (m/w/d)",
-      "subtitle": "virtual7 GmbH • Remote (Homeoffice)",
-      "description": "Hiring at virtual7 GmbH (Remote (Homeoffice)). Skills & tags: Customer Cluster Environment, Transportation & Energy, Remote.",
+      "title": "Telefonist/in",
+      "subtitle": "St. Publius Corporate Services Limited • Remote (London)",
+      "description": "Hiring at St. Publius Corporate Services Limited (Remote (London)). Skills & tags: Remote, Customer Service.",
       "badge": "REMOTE",
-      "metricPrimary": "virtual7 GmbH",
-      "metricSecondary": "Remote (Homeoffice)",
-      "ratingText": "Customer Cluster Environment • Transportation & Energy • Remote",
+      "metricPrimary": "St. Publius Corporate Services Limited",
+      "metricSecondary": "Remote (London)",
+      "ratingText": "Remote • Customer Service",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-435927?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.co.uk/jobs/companies/st-publius-corporate-services-limited/telefonist-in-london-407102?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at virtual7 GmbH",
-        "Tagged stack: Customer Cluster Environment, Transportation & Energy, Remote",
+        "Direct application listing at St. Publius Corporate Services Limited",
+        "Tagged stack: Remote, Customer Service",
         "Updated automatically every 6 hours"
       ],
       "cons": [
@@ -1893,23 +1893,23 @@
     },
     {
       "id": "job-8",
-      "slug": "senior-oracle-data-engineer-m-w-d-virtual7-gmbh-job8",
+      "slug": "3-freelance-researchers-pave-insight-ltd-job8",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "Senior Oracle Data Engineer (m/w/d)",
-      "subtitle": "virtual7 GmbH • Remote (Homeoffice)",
-      "description": "Hiring at virtual7 GmbH (Remote (Homeoffice)). Skills & tags: Customer Cluster Finance, Remote.",
+      "title": "3 Freelance Researchers",
+      "subtitle": "PAVE Insight Ltd • Remote (London)",
+      "description": "Hiring at PAVE Insight Ltd (Remote (London)). Skills & tags: Remote, Market Research, Analysis.",
       "badge": "REMOTE",
-      "metricPrimary": "virtual7 GmbH",
-      "metricSecondary": "Remote (Homeoffice)",
-      "ratingText": "Customer Cluster Finance • Remote",
+      "metricPrimary": "PAVE Insight Ltd",
+      "metricSecondary": "Remote (London)",
+      "ratingText": "Remote • Market Research • Analysis",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-430239?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.co.uk/jobs/companies/pave-insight-ltd/3-freelance-researchers-london-4665?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at virtual7 GmbH",
-        "Tagged stack: Customer Cluster Finance, Remote",
+        "Direct application listing at PAVE Insight Ltd",
+        "Tagged stack: Remote, Market Research, Analysis",
         "Updated automatically every 6 hours"
       ],
       "cons": [
@@ -1920,23 +1920,23 @@
     },
     {
       "id": "job-9",
-      "slug": "detection-security-automation-engineer-m-w-d-virtual7-gmbh-job9",
+      "slug": "remote-sap-r2r-functional-38-system-integration-lead-prostaff-sc-job9",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "Detection & Security Automation Engineer (m/w/d)",
-      "subtitle": "virtual7 GmbH • Remote (Homeoffice)",
-      "description": "Hiring at virtual7 GmbH (Remote (Homeoffice)). Skills & tags: Customer Cluster Defense & Public Security, Remote.",
+      "title": "Remote SAP R2R Functional &#38; System Integration Lead",
+      "subtitle": "PROSTAFF Schweiz GmbH • Remote (Zürich)",
+      "description": "Hiring at PROSTAFF Schweiz GmbH (Remote (Zürich)). Skills & tags: Remote, SAP/ERP Consulting, Development.",
       "badge": "REMOTE",
-      "metricPrimary": "virtual7 GmbH",
-      "metricSecondary": "Remote (Homeoffice)",
-      "ratingText": "Customer Cluster Defense & Public Security • Remote",
+      "metricPrimary": "PROSTAFF Schweiz GmbH",
+      "metricSecondary": "Remote (Zürich)",
+      "ratingText": "Remote • SAP/ERP Consulting • Development",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-178409?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-sap-r2r-functional-38-system-integration-lead-zurich-472521?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at virtual7 GmbH",
-        "Tagged stack: Customer Cluster Defense & Public Security, Remote",
+        "Direct application listing at PROSTAFF Schweiz GmbH",
+        "Tagged stack: Remote, SAP/ERP Consulting, Development",
         "Updated automatically every 6 hours"
       ],
       "cons": [
@@ -1947,23 +1947,23 @@
     },
     {
       "id": "job-10",
-      "slug": "senior-data-scientist-duck-duck-go-job10",
+      "slug": "remote-fullstack-developer-java-react-deutsch-prostaff-schweiz-g-job10",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "Senior Data Scientist",
-      "subtitle": "Duck Duck Go • Remote (Remote)",
-      "description": "Hiring at Duck Duck Go (Remote (Remote)). Skills & tags: Data Science.",
+      "title": "Remote Fullstack Developer (Java/ React) – Deutsch)",
+      "subtitle": "PROSTAFF Schweiz GmbH • Remote (Zürich)",
+      "description": "Hiring at PROSTAFF Schweiz GmbH (Remote (Zürich)). Skills & tags: Remote, Software Development.",
       "badge": "REMOTE",
-      "metricPrimary": "Duck Duck Go",
-      "metricSecondary": "Remote (Remote)",
-      "ratingText": "Data Science",
+      "metricPrimary": "PROSTAFF Schweiz GmbH",
+      "metricSecondary": "Remote (Zürich)",
+      "ratingText": "Remote • Software Development",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-data-scientist-476639?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-fullstack-developer-java-react-deutsch-zurich-157767?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at Duck Duck Go",
-        "Tagged stack: Data Science",
+        "Direct application listing at PROSTAFF Schweiz GmbH",
+        "Tagged stack: Remote, Software Development",
         "Updated automatically every 6 hours"
       ],
       "cons": [
@@ -1974,23 +1974,23 @@
     },
     {
       "id": "job-11",
-      "slug": "senior-product-engineer-ims-all-genders-distribusion-technologie-job11",
+      "slug": "remote-adobe-aem-forms-developer-deutsch-prostaff-schweiz-gmbh-job11",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "Senior Product Engineer, IMS (all genders)",
-      "subtitle": "Distribusion Technologies • Remote (Remote job)",
-      "description": "Hiring at Distribusion Technologies (Remote (Remote job)). Skills & tags: Technology, Remote.",
+      "title": "Remote Adobe AEM Forms Developer (Deutsch)",
+      "subtitle": "PROSTAFF Schweiz GmbH • Remote (Zürich)",
+      "description": "Hiring at PROSTAFF Schweiz GmbH (Remote (Zürich)). Skills & tags: Remote, Software Development.",
       "badge": "REMOTE",
-      "metricPrimary": "Distribusion Technologies",
-      "metricSecondary": "Remote (Remote job)",
-      "ratingText": "Technology • Remote",
+      "metricPrimary": "PROSTAFF Schweiz GmbH",
+      "metricSecondary": "Remote (Zürich)",
+      "ratingText": "Remote • Software Development",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-product-engineer-ims-all-genders-berlin-209908?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-adobe-aem-forms-developer-deutsch-zurich-440705?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at Distribusion Technologies",
-        "Tagged stack: Technology, Remote",
+        "Direct application listing at PROSTAFF Schweiz GmbH",
+        "Tagged stack: Remote, Software Development",
         "Updated automatically every 6 hours"
       ],
       "cons": [
@@ -2001,23 +2001,23 @@
     },
     {
       "id": "job-12",
-      "slug": "ai-agent-builder-intern-student-project-3-6-months-transreport-l-job12",
+      "slug": "talent-recruitment-internship-syncvr-medical-b-v-gmbh-aps-ltd-job12",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "AI Agent Builder Intern (Student Project / 3- 6 Months)",
-      "subtitle": "Transreport Limited • Remote (London)",
-      "description": "Hiring at Transreport Limited (Remote (London)). Skills & tags: Remote, Data Scientist.",
+      "title": "Talent & Recruitment Internship",
+      "subtitle": "SyncVR Medical B.V. / GmbH / ApS / Ltd. • Remote (Utrecht)",
+      "description": "Hiring at SyncVR Medical B.V. / GmbH / ApS / Ltd. (Remote (Utrecht)). Skills & tags: Remote, Recruitment and Selection.",
       "badge": "REMOTE",
-      "metricPrimary": "Transreport Limited",
-      "metricSecondary": "Remote (London)",
-      "ratingText": "Remote • Data Scientist",
+      "metricPrimary": "SyncVR Medical B.V. / GmbH / ApS / Ltd.",
+      "metricSecondary": "Remote (Utrecht)",
+      "ratingText": "Remote • Recruitment and Selection",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.co.uk/jobs/companies/transreport-limited/ai-agent-builder-intern-student-project-3-6-months-london-91002?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.nl/jobs/companies/syncvr-medical-bv-gmbh-aps-ltd/talent-recruitment-internship-utrecht-158027?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at Transreport Limited",
-        "Tagged stack: Remote, Data Scientist",
+        "Direct application listing at SyncVR Medical B.V. / GmbH / ApS / Ltd.",
+        "Tagged stack: Remote, Recruitment and Selection",
         "Updated automatically every 6 hours"
       ],
       "cons": [
@@ -2028,23 +2028,23 @@
     },
     {
       "id": "job-13",
-      "slug": "sales-manager-retail-fashion-equity-based-street-job13",
+      "slug": "legal-intern-workingstudent-m-f-d-buena-job13",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "Sales Manager Retail & Fashion (Equity Based)",
-      "subtitle": "STREET • Remote (London)",
-      "description": "Hiring at STREET (Remote (London)). Skills & tags: Remote, Business Development.",
-      "badge": "REMOTE",
-      "metricPrimary": "STREET",
-      "metricSecondary": "Remote (London)",
-      "ratingText": "Remote • Business Development",
+      "title": "Legal Intern/Workingstudent (m/f/d)",
+      "subtitle": "Buena • Berlin",
+      "description": "Hiring at Buena (Berlin). Skills & tags: Legal.",
+      "badge": "TECH",
+      "metricPrimary": "Buena",
+      "metricSecondary": "Berlin",
+      "ratingText": "Legal",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.co.uk/jobs/companies/street/sales-manager-retail-fashion-equity-based-london-194447?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/buena/legal-intern-workingstudent-berlin-353269?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at STREET",
-        "Tagged stack: Remote, Business Development",
+        "Direct application listing at Buena",
+        "Tagged stack: Legal",
         "Updated automatically every 6 hours"
       ],
       "cons": [
@@ -2055,23 +2055,23 @@
     },
     {
       "id": "job-14",
-      "slug": "regional-vp-of-sales-dach-and-cee-regions-monday-com-job14",
+      "slug": "talent-acquisition-praktikum-m-f-d-buena-job14",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "Regional VP of Sales, DACH and CEE regions",
-      "subtitle": "Monday.com • Munich",
-      "description": "Hiring at Monday.com (Munich). Skills & tags: Consulting.",
+      "title": "Talent Acquisition Praktikum (m/f/d)",
+      "subtitle": "Buena • Berlin",
+      "description": "Hiring at Buena (Berlin). Skills & tags: People.",
       "badge": "TECH",
-      "metricPrimary": "Monday.com",
-      "metricSecondary": "Munich",
-      "ratingText": "Consulting",
+      "metricPrimary": "Buena",
+      "metricSecondary": "Berlin",
+      "ratingText": "People",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/mondaycom/regional-vp-of-sales-dach-and-cee-regions-munich-227907?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/buena/talent-acquisition-praktikum-berlin-294499?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at Monday.com",
-        "Tagged stack: Consulting",
+        "Direct application listing at Buena",
+        "Tagged stack: People",
         "Updated automatically every 6 hours"
       ],
       "cons": [
@@ -2082,23 +2082,23 @@
     },
     {
       "id": "job-15",
-      "slug": "customer-success-manager-mid-market-harvey-job15",
+      "slug": "entwickler-in-f-r-automatisierung-vor-ort-n8n-zapier-make-m-w-d--job15",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "Customer Success Manager, Mid Market",
-      "subtitle": "Harvey • Munich",
-      "description": "Hiring at Harvey (Munich). Skills & tags: Customer Success.",
+      "title": "Entwickler:in für Automatisierung - vor Ort - (n8n / Zapier / Make) (m/w/d)",
+      "subtitle": "Goldmantax • Düsseldorf",
+      "description": "Hiring at Goldmantax (Düsseldorf). Skills & tags: Information technology, vocational.",
       "badge": "TECH",
-      "metricPrimary": "Harvey",
-      "metricSecondary": "Munich",
-      "ratingText": "Customer Success",
+      "metricPrimary": "Goldmantax",
+      "metricSecondary": "Düsseldorf",
+      "ratingText": "Information technology • vocational",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/harvey/customer-success-manager-mid-market-munich-220397?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/goldmantax/entwicklerin-fur-automatisierung-vor-ort-n8n-zapier-make-dusseldorf-444943?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at Harvey",
-        "Tagged stack: Customer Success",
+        "Direct application listing at Goldmantax",
+        "Tagged stack: Information technology, vocational",
         "Updated automatically every 6 hours"
       ],
       "cons": [
