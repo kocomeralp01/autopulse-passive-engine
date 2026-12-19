@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T21:49:54.292Z",
+  "generatedAt": "2026-12-19T04:53:26.531Z",
   "sourcesStatus": {
     "deals": "live",
     "ai": "live",
     "jobs": "live"
   },
   "counts": {
-    "total": 66,
+    "total": 51,
     "deals": 24,
-    "aiTools": 27,
+    "aiTools": 12,
     "jobs": 15,
     "programmaticPages": 36
   },
@@ -55,7 +55,47 @@
     },
     {
       "id": "deal-2",
-      "slug": "the-serena-villa-files-deal2",
+      "slug": "hoodies-squad-alcoholypse-deal2",
+      "category": "deal",
+      "categoryLabel": "Flash Deal",
+      "title": "Hoodies Squad: Alcoholypse",
+      "subtitle": "67% OFF — $12.56 (Reg. $37.98)",
+      "description": "Hoodies Squad: Alcoholypse is currently discounted by 67% down to $12.56 from $37.98. Rating: Mixed (68%).",
+      "badge": "-67%",
+      "metricPrimary": "$12.56",
+      "metricSecondary": "Was $37.98",
+      "ratingText": "Mixed",
+      "ratingScore": 68,
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2845310/2228c01cafe66238bcb4b6e2a0a138bec966eb71/capsule_231x87.jpg?t=1797433138",
+      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=yBxLOJwsFYqBjKTd8RTl4Fkk43Hbe4%252FczotUNaRuSn8%253D&utm_source=autopulse&utm_medium=radar",
+      "partnerLinks": [
+        {
+          "label": "Instant Gaming Price Check",
+          "url": "https://www.instant-gaming.com/en/search/?q=Hoodies%20Squad%3A%20Alcoholypse&igr=gamer-pulse"
+        },
+        {
+          "label": "G2A Global Key Check",
+          "url": "https://www.g2a.com/search?query=Hoodies%20Squad%3A%20Alcoholypse&ref=autopulse"
+        },
+        {
+          "label": "Amazon Digital / Gear",
+          "url": "https://www.amazon.com/s?k=Hoodies%20Squad%3A%20Alcoholypse&tag=autopulse-20"
+        }
+      ],
+      "pros": [
+        "Save 67% ($25.42) compared to retail price",
+        "Verified community score: 68% (Mixed)",
+        "Instant digital delivery with global comparison options"
+      ],
+      "cons": [
+        "Flash discount window can expire within hours",
+        "Regional activation rules may vary by storefront"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "deal-3",
+      "slug": "the-serena-villa-files-deal3",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "The Serena Villa Files",
@@ -94,8 +134,8 @@
       "hasDetailPage": true
     },
     {
-      "id": "deal-3",
-      "slug": "gray-zone-warfare-deal3",
+      "id": "deal-4",
+      "slug": "gray-zone-warfare-deal4",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Gray Zone Warfare",
@@ -134,8 +174,8 @@
       "hasDetailPage": true
     },
     {
-      "id": "deal-4",
-      "slug": "suicide-squad-kill-the-justice-league-deal4",
+      "id": "deal-5",
+      "slug": "suicide-squad-kill-the-justice-league-deal5",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Suicide Squad: Kill the Justice League",
@@ -174,8 +214,8 @@
       "hasDetailPage": true
     },
     {
-      "id": "deal-5",
-      "slug": "suicide-squad-kill-the-justice-league-deal5",
+      "id": "deal-6",
+      "slug": "suicide-squad-kill-the-justice-league-deal6",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Suicide Squad: Kill the Justice League",
@@ -214,8 +254,8 @@
       "hasDetailPage": true
     },
     {
-      "id": "deal-6",
-      "slug": "suicide-squad-kill-the-justice-league-deal6",
+      "id": "deal-7",
+      "slug": "suicide-squad-kill-the-justice-league-deal7",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Suicide Squad: Kill the Justice League",
@@ -254,8 +294,8 @@
       "hasDetailPage": true
     },
     {
-      "id": "deal-7",
-      "slug": "suicide-squad-kill-the-justice-league-deal7",
+      "id": "deal-8",
+      "slug": "suicide-squad-kill-the-justice-league-deal8",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Suicide Squad: Kill the Justice League",
@@ -294,8 +334,8 @@
       "hasDetailPage": true
     },
     {
-      "id": "deal-8",
-      "slug": "suicide-squad-kill-the-justice-league-deal8",
+      "id": "deal-9",
+      "slug": "suicide-squad-kill-the-justice-league-deal9",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Suicide Squad: Kill the Justice League",
@@ -334,8 +374,8 @@
       "hasDetailPage": true
     },
     {
-      "id": "deal-9",
-      "slug": "gray-zone-warfare-deal9",
+      "id": "deal-10",
+      "slug": "gray-zone-warfare-deal10",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Gray Zone Warfare",
@@ -374,8 +414,8 @@
       "hasDetailPage": true
     },
     {
-      "id": "deal-10",
-      "slug": "gray-zone-warfare-deal10",
+      "id": "deal-11",
+      "slug": "gray-zone-warfare-deal11",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Gray Zone Warfare",
@@ -414,8 +454,8 @@
       "hasDetailPage": true
     },
     {
-      "id": "deal-11",
-      "slug": "suicide-squad-kill-the-justice-league-deal11",
+      "id": "deal-12",
+      "slug": "suicide-squad-kill-the-justice-league-deal12",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Suicide Squad: Kill the Justice League",
@@ -454,8 +494,8 @@
       "hasDetailPage": true
     },
     {
-      "id": "deal-12",
-      "slug": "suicide-squad-kill-the-justice-league-deal12",
+      "id": "deal-13",
+      "slug": "suicide-squad-kill-the-justice-league-deal13",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Suicide Squad: Kill the Justice League",
@@ -491,11 +531,11 @@
         "Flash discount window can expire within hours",
         "Regional activation rules may vary by storefront"
       ],
-      "hasDetailPage": true
+      "hasDetailPage": false
     },
     {
-      "id": "deal-13",
-      "slug": "suicide-squad-kill-the-justice-league-digital-deluxe-edition-deal13",
+      "id": "deal-14",
+      "slug": "suicide-squad-kill-the-justice-league-digital-deluxe-edition-deal14",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Suicide Squad: Kill the Justice League - Digital Deluxe Edition",
@@ -534,8 +574,8 @@
       "hasDetailPage": false
     },
     {
-      "id": "deal-14",
-      "slug": "ea-sports-pga-tour-deal14",
+      "id": "deal-15",
+      "slug": "ea-sports-pga-tour-deal15",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "EA SPORTS PGA TOUR",
@@ -574,8 +614,8 @@
       "hasDetailPage": false
     },
     {
-      "id": "deal-15",
-      "slug": "suicide-squad-kill-the-justice-league-deluxe-edition-deal15",
+      "id": "deal-16",
+      "slug": "suicide-squad-kill-the-justice-league-deluxe-edition-deal16",
       "category": "deal",
       "categoryLabel": "Flash Deal",
       "title": "Suicide Squad: Kill the Justice League - Deluxe Edition",
@@ -605,46 +645,6 @@
       "pros": [
         "Save 96% ($95.88) compared to retail price",
         "Verified community score: 0% (Positive)",
-        "Instant digital delivery with global comparison options"
-      ],
-      "cons": [
-        "Flash discount window can expire within hours",
-        "Regional activation rules may vary by storefront"
-      ],
-      "hasDetailPage": false
-    },
-    {
-      "id": "deal-16",
-      "slug": "hoodies-squad-alcoholypse-deal16",
-      "category": "deal",
-      "categoryLabel": "Flash Deal",
-      "title": "Hoodies Squad: Alcoholypse",
-      "subtitle": "67% OFF — $12.56 (Reg. $37.98)",
-      "description": "Hoodies Squad: Alcoholypse is currently discounted by 67% down to $12.56 from $37.98. Rating: Mixed (68%).",
-      "badge": "-67%",
-      "metricPrimary": "$12.56",
-      "metricSecondary": "Was $37.98",
-      "ratingText": "Mixed",
-      "ratingScore": 68,
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2845310/2228c01cafe66238bcb4b6e2a0a138bec966eb71/capsule_231x87.jpg?t=1797433138",
-      "outboundUrl": "https://www.cheapshark.com/redirect?dealID=yBxLOJwsFYqBjKTd8RTl4Fkk43Hbe4%252FczotUNaRuSn8%253D&utm_source=autopulse&utm_medium=radar",
-      "partnerLinks": [
-        {
-          "label": "Instant Gaming Price Check",
-          "url": "https://www.instant-gaming.com/en/search/?q=Hoodies%20Squad%3A%20Alcoholypse&igr=gamer-pulse"
-        },
-        {
-          "label": "G2A Global Key Check",
-          "url": "https://www.g2a.com/search?query=Hoodies%20Squad%3A%20Alcoholypse&ref=autopulse"
-        },
-        {
-          "label": "Amazon Digital / Gear",
-          "url": "https://www.amazon.com/s?k=Hoodies%20Squad%3A%20Alcoholypse&tag=autopulse-20"
-        }
-      ],
-      "pros": [
-        "Save 67% ($25.42) compared to retail price",
-        "Verified community score: 68% (Mixed)",
         "Instant digital delivery with global comparison options"
       ],
       "cons": [
@@ -975,22 +975,22 @@
     },
     {
       "id": "ai-1",
-      "slug": "crmne-ruby-llm-ai1",
+      "slug": "will-mcp-apps-kill-the-web-let-s-find-out-live-demo-ai1",
       "category": "ai",
-      "categoryLabel": "GitHub AI",
-      "title": "crmne/ruby_llm",
-      "subtitle": "GitHub AI • Ruby • 4,545 signals",
-      "description": "The Ruby AI framework.",
-      "badge": "★ 4,545",
-      "metricPrimary": "Ruby",
-      "metricSecondary": "4,545 Stars/Reactions",
-      "ratingText": "GitHub AI",
-      "ratingScore": 4545,
+      "categoryLabel": "Dev.to AI",
+      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+      "subtitle": "Dev.to AI • ai, mcp • 156 signals",
+      "description": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...",
+      "badge": "♥ 156",
+      "metricPrimary": "ai, mcp",
+      "metricSecondary": "156 Stars/Reactions",
+      "ratingText": "Dev.to AI",
+      "ratingScore": 156,
       "thumb": "",
-      "outboundUrl": "https://github.com/crmne/ruby_llm?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (4,545 stars/reactions)",
+        "Active community traction (156 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1002,412 +1002,7 @@
     },
     {
       "id": "ai-2",
-      "slug": "morluto-rea-ai2",
-      "category": "ai",
-      "categoryLabel": "GitHub AI",
-      "title": "morluto/rea",
-      "subtitle": "GitHub AI • TypeScript • 503,906 signals",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "badge": "★ 503,906",
-      "metricPrimary": "TypeScript",
-      "metricSecondary": "503,906 Stars/Reactions",
-      "ratingText": "GitHub AI",
-      "ratingScore": 503906,
-      "thumb": "",
-      "outboundUrl": "https://github.com/morluto/rea?utm_source=autopulse&utm_medium=ai-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Active community traction (503,906 stars/reactions)",
-        "Zero upfront license cost to inspect and prototype",
-        "Easily pairable with cloud cron jobs and serverless automation"
-      ],
-      "cons": [
-        "Requires basic configuration or hosting environment",
-        "Open-source tools move fast — verify version compatibility"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "ai-3",
-      "slug": "baarai-artex-ai3",
-      "category": "ai",
-      "categoryLabel": "GitHub AI",
-      "title": "BaaRai/ARTEX",
-      "subtitle": "GitHub AI • Go • 46,087 signals",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "badge": "★ 46,087",
-      "metricPrimary": "Go",
-      "metricSecondary": "46,087 Stars/Reactions",
-      "ratingText": "GitHub AI",
-      "ratingScore": 46087,
-      "thumb": "",
-      "outboundUrl": "https://github.com/BaaRai/ARTEX?utm_source=autopulse&utm_medium=ai-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Active community traction (46,087 stars/reactions)",
-        "Zero upfront license cost to inspect and prototype",
-        "Easily pairable with cloud cron jobs and serverless automation"
-      ],
-      "cons": [
-        "Requires basic configuration or hosting environment",
-        "Open-source tools move fast — verify version compatibility"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "ai-4",
-      "slug": "mastra-ai-mastra-ai4",
-      "category": "ai",
-      "categoryLabel": "GitHub AI",
-      "title": "mastra-ai/mastra",
-      "subtitle": "GitHub AI • TypeScript • 30,275 signals",
-      "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
-      "badge": "★ 30,275",
-      "metricPrimary": "TypeScript",
-      "metricSecondary": "30,275 Stars/Reactions",
-      "ratingText": "GitHub AI",
-      "ratingScore": 30275,
-      "thumb": "",
-      "outboundUrl": "https://github.com/mastra-ai/mastra?utm_source=autopulse&utm_medium=ai-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Active community traction (30,275 stars/reactions)",
-        "Zero upfront license cost to inspect and prototype",
-        "Easily pairable with cloud cron jobs and serverless automation"
-      ],
-      "cons": [
-        "Requires basic configuration or hosting environment",
-        "Open-source tools move fast — verify version compatibility"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "ai-5",
-      "slug": "headroomlabs-ai-headroom-ai5",
-      "category": "ai",
-      "categoryLabel": "GitHub AI",
-      "title": "headroomlabs-ai/headroom",
-      "subtitle": "GitHub AI • Python • 82,277 signals",
-      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-      "badge": "★ 82,277",
-      "metricPrimary": "Python",
-      "metricSecondary": "82,277 Stars/Reactions",
-      "ratingText": "GitHub AI",
-      "ratingScore": 82277,
-      "thumb": "",
-      "outboundUrl": "https://github.com/headroomlabs-ai/headroom?utm_source=autopulse&utm_medium=ai-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Active community traction (82,277 stars/reactions)",
-        "Zero upfront license cost to inspect and prototype",
-        "Easily pairable with cloud cron jobs and serverless automation"
-      ],
-      "cons": [
-        "Requires basic configuration or hosting environment",
-        "Open-source tools move fast — verify version compatibility"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "ai-6",
-      "slug": "netdata-netdata-ai6",
-      "category": "ai",
-      "categoryLabel": "GitHub AI",
-      "title": "netdata/netdata",
-      "subtitle": "GitHub AI • Go • 81,951 signals",
-      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-      "badge": "★ 81,951",
-      "metricPrimary": "Go",
-      "metricSecondary": "81,951 Stars/Reactions",
-      "ratingText": "GitHub AI",
-      "ratingScore": 81951,
-      "thumb": "",
-      "outboundUrl": "https://github.com/netdata/netdata?utm_source=autopulse&utm_medium=ai-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Active community traction (81,951 stars/reactions)",
-        "Zero upfront license cost to inspect and prototype",
-        "Easily pairable with cloud cron jobs and serverless automation"
-      ],
-      "cons": [
-        "Requires basic configuration or hosting environment",
-        "Open-source tools move fast — verify version compatibility"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "ai-7",
-      "slug": "kubernetes-sigs-agent-sandbox-ai7",
-      "category": "ai",
-      "categoryLabel": "GitHub AI",
-      "title": "kubernetes-sigs/agent-sandbox",
-      "subtitle": "GitHub AI • Go • 4,949 signals",
-      "description": "agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes  and reinforcement learning (RL).",
-      "badge": "★ 4,949",
-      "metricPrimary": "Go",
-      "metricSecondary": "4,949 Stars/Reactions",
-      "ratingText": "GitHub AI",
-      "ratingScore": 4949,
-      "thumb": "",
-      "outboundUrl": "https://github.com/kubernetes-sigs/agent-sandbox?utm_source=autopulse&utm_medium=ai-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Active community traction (4,949 stars/reactions)",
-        "Zero upfront license cost to inspect and prototype",
-        "Easily pairable with cloud cron jobs and serverless automation"
-      ],
-      "cons": [
-        "Requires basic configuration or hosting environment",
-        "Open-source tools move fast — verify version compatibility"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "ai-8",
-      "slug": "pingdotgg-t3code-ai8",
-      "category": "ai",
-      "categoryLabel": "GitHub AI",
-      "title": "pingdotgg/t3code",
-      "subtitle": "GitHub AI • TypeScript • 104,838 signals",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "badge": "★ 104,838",
-      "metricPrimary": "TypeScript",
-      "metricSecondary": "104,838 Stars/Reactions",
-      "ratingText": "GitHub AI",
-      "ratingScore": 104838,
-      "thumb": "",
-      "outboundUrl": "https://github.com/pingdotgg/t3code?utm_source=autopulse&utm_medium=ai-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Active community traction (104,838 stars/reactions)",
-        "Zero upfront license cost to inspect and prototype",
-        "Easily pairable with cloud cron jobs and serverless automation"
-      ],
-      "cons": [
-        "Requires basic configuration or hosting environment",
-        "Open-source tools move fast — verify version compatibility"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "ai-9",
-      "slug": "unslothai-unsloth-ai9",
-      "category": "ai",
-      "categoryLabel": "GitHub AI",
-      "title": "unslothai/unsloth",
-      "subtitle": "GitHub AI • Python • 84,612 signals",
-      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "badge": "★ 84,612",
-      "metricPrimary": "Python",
-      "metricSecondary": "84,612 Stars/Reactions",
-      "ratingText": "GitHub AI",
-      "ratingScore": 84612,
-      "thumb": "",
-      "outboundUrl": "https://github.com/unslothai/unsloth?utm_source=autopulse&utm_medium=ai-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Active community traction (84,612 stars/reactions)",
-        "Zero upfront license cost to inspect and prototype",
-        "Easily pairable with cloud cron jobs and serverless automation"
-      ],
-      "cons": [
-        "Requires basic configuration or hosting environment",
-        "Open-source tools move fast — verify version compatibility"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "ai-10",
-      "slug": "builderio-agent-native-ai10",
-      "category": "ai",
-      "categoryLabel": "GitHub AI",
-      "title": "BuilderIO/agent-native",
-      "subtitle": "GitHub AI • TypeScript • 7,885 signals",
-      "description": "A framework for building agentic apps",
-      "badge": "★ 7,885",
-      "metricPrimary": "TypeScript",
-      "metricSecondary": "7,885 Stars/Reactions",
-      "ratingText": "GitHub AI",
-      "ratingScore": 7885,
-      "thumb": "",
-      "outboundUrl": "https://github.com/BuilderIO/agent-native?utm_source=autopulse&utm_medium=ai-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Active community traction (7,885 stars/reactions)",
-        "Zero upfront license cost to inspect and prototype",
-        "Easily pairable with cloud cron jobs and serverless automation"
-      ],
-      "cons": [
-        "Requires basic configuration or hosting environment",
-        "Open-source tools move fast — verify version compatibility"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "ai-11",
-      "slug": "openclaw-openclaw-ai11",
-      "category": "ai",
-      "categoryLabel": "GitHub AI",
-      "title": "openclaw/openclaw",
-      "subtitle": "GitHub AI • TypeScript • 396,412 signals",
-      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "badge": "★ 396,412",
-      "metricPrimary": "TypeScript",
-      "metricSecondary": "396,412 Stars/Reactions",
-      "ratingText": "GitHub AI",
-      "ratingScore": 396412,
-      "thumb": "",
-      "outboundUrl": "https://github.com/openclaw/openclaw?utm_source=autopulse&utm_medium=ai-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Active community traction (396,412 stars/reactions)",
-        "Zero upfront license cost to inspect and prototype",
-        "Easily pairable with cloud cron jobs and serverless automation"
-      ],
-      "cons": [
-        "Requires basic configuration or hosting environment",
-        "Open-source tools move fast — verify version compatibility"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "ai-12",
-      "slug": "librechat-ai-librechat-ai12",
-      "category": "ai",
-      "categoryLabel": "GitHub AI",
-      "title": "LibreChat-AI/LibreChat",
-      "subtitle": "GitHub AI • TypeScript • 48,356 signals",
-      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-      "badge": "★ 48,356",
-      "metricPrimary": "TypeScript",
-      "metricSecondary": "48,356 Stars/Reactions",
-      "ratingText": "GitHub AI",
-      "ratingScore": 48356,
-      "thumb": "",
-      "outboundUrl": "https://github.com/LibreChat-AI/LibreChat?utm_source=autopulse&utm_medium=ai-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Active community traction (48,356 stars/reactions)",
-        "Zero upfront license cost to inspect and prototype",
-        "Easily pairable with cloud cron jobs and serverless automation"
-      ],
-      "cons": [
-        "Requires basic configuration or hosting environment",
-        "Open-source tools move fast — verify version compatibility"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "ai-13",
-      "slug": "heygen-com-hyperframes-ai13",
-      "category": "ai",
-      "categoryLabel": "GitHub AI",
-      "title": "heygen-com/hyperframes",
-      "subtitle": "GitHub AI • TypeScript • 110,102 signals",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "badge": "★ 110,102",
-      "metricPrimary": "TypeScript",
-      "metricSecondary": "110,102 Stars/Reactions",
-      "ratingText": "GitHub AI",
-      "ratingScore": 110102,
-      "thumb": "",
-      "outboundUrl": "https://github.com/heygen-com/hyperframes?utm_source=autopulse&utm_medium=ai-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Active community traction (110,102 stars/reactions)",
-        "Zero upfront license cost to inspect and prototype",
-        "Easily pairable with cloud cron jobs and serverless automation"
-      ],
-      "cons": [
-        "Requires basic configuration or hosting environment",
-        "Open-source tools move fast — verify version compatibility"
-      ],
-      "hasDetailPage": false
-    },
-    {
-      "id": "ai-14",
-      "slug": "nousresearch-hermes-agent-ai14",
-      "category": "ai",
-      "categoryLabel": "GitHub AI",
-      "title": "NousResearch/hermes-agent",
-      "subtitle": "GitHub AI • Python • 274,232 signals",
-      "description": "The agent that grows with you",
-      "badge": "★ 274,232",
-      "metricPrimary": "Python",
-      "metricSecondary": "274,232 Stars/Reactions",
-      "ratingText": "GitHub AI",
-      "ratingScore": 274232,
-      "thumb": "",
-      "outboundUrl": "https://github.com/NousResearch/hermes-agent?utm_source=autopulse&utm_medium=ai-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Active community traction (274,232 stars/reactions)",
-        "Zero upfront license cost to inspect and prototype",
-        "Easily pairable with cloud cron jobs and serverless automation"
-      ],
-      "cons": [
-        "Requires basic configuration or hosting environment",
-        "Open-source tools move fast — verify version compatibility"
-      ],
-      "hasDetailPage": false
-    },
-    {
-      "id": "ai-15",
-      "slug": "yc-software-qm-ai15",
-      "category": "ai",
-      "categoryLabel": "GitHub AI",
-      "title": "yc-software/qm",
-      "subtitle": "GitHub AI • TypeScript • 16,675 signals",
-      "description": "Multiplayer agent harness for teams",
-      "badge": "★ 16,675",
-      "metricPrimary": "TypeScript",
-      "metricSecondary": "16,675 Stars/Reactions",
-      "ratingText": "GitHub AI",
-      "ratingScore": 16675,
-      "thumb": "",
-      "outboundUrl": "https://github.com/yc-software/qm?utm_source=autopulse&utm_medium=ai-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Active community traction (16,675 stars/reactions)",
-        "Zero upfront license cost to inspect and prototype",
-        "Easily pairable with cloud cron jobs and serverless automation"
-      ],
-      "cons": [
-        "Requires basic configuration or hosting environment",
-        "Open-source tools move fast — verify version compatibility"
-      ],
-      "hasDetailPage": false
-    },
-    {
-      "id": "ai-16",
-      "slug": "will-mcp-apps-kill-the-web-let-s-find-out-live-demo-ai16",
-      "category": "ai",
-      "categoryLabel": "Dev.to AI",
-      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
-      "subtitle": "Dev.to AI • ai, mcp • 155 signals",
-      "description": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...",
-      "badge": "♥ 155",
-      "metricPrimary": "ai, mcp",
-      "metricSecondary": "155 Stars/Reactions",
-      "ratingText": "Dev.to AI",
-      "ratingScore": 155,
-      "thumb": "",
-      "outboundUrl": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2?utm_source=autopulse&utm_medium=ai-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Active community traction (155 stars/reactions)",
-        "Zero upfront license cost to inspect and prototype",
-        "Easily pairable with cloud cron jobs and serverless automation"
-      ],
-      "cons": [
-        "Requires basic configuration or hosting environment",
-        "Open-source tools move fast — verify version compatibility"
-      ],
-      "hasDetailPage": false
-    },
-    {
-      "id": "ai-17",
-      "slug": "i-just-wanted-a-browser-translator-that-felt-right-ai17",
+      "slug": "i-just-wanted-a-browser-translator-that-felt-right-ai2",
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "I Just Wanted a Browser Translator That Felt Right ☕",
@@ -1430,11 +1025,11 @@
         "Requires basic configuration or hosting environment",
         "Open-source tools move fast — verify version compatibility"
       ],
-      "hasDetailPage": false
+      "hasDetailPage": true
     },
     {
-      "id": "ai-18",
-      "slug": "how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-ai18",
+      "id": "ai-3",
+      "slug": "how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-ai3",
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "How SynthID hides a watermark in AI text (and why it skips code)",
@@ -1457,11 +1052,11 @@
         "Requires basic configuration or hosting environment",
         "Open-source tools move fast — verify version compatibility"
       ],
-      "hasDetailPage": false
+      "hasDetailPage": true
     },
     {
-      "id": "ai-19",
-      "slug": "the-third-cup-less-is-more-ai19",
+      "id": "ai-4",
+      "slug": "the-third-cup-less-is-more-ai4",
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "The Third Cup: Less Is More",
@@ -1484,11 +1079,11 @@
         "Requires basic configuration or hosting environment",
         "Open-source tools move fast — verify version compatibility"
       ],
-      "hasDetailPage": false
+      "hasDetailPage": true
     },
     {
-      "id": "ai-20",
-      "slug": "i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answe-ai20",
+      "id": "ai-5",
+      "slug": "i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answe-ai5",
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "I ask this question 1 year ago and still no one is able to answer it: \"We Automated Writing Code. But WHO Is Going to Understand the System?\"",
@@ -1511,11 +1106,11 @@
         "Requires basic configuration or hosting environment",
         "Open-source tools move fast — verify version compatibility"
       ],
-      "hasDetailPage": false
+      "hasDetailPage": true
     },
     {
-      "id": "ai-21",
-      "slug": "i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked--ai21",
+      "id": "ai-6",
+      "slug": "i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked--ai6",
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
@@ -1538,11 +1133,11 @@
         "Requires basic configuration or hosting environment",
         "Open-source tools move fast — verify version compatibility"
       ],
-      "hasDetailPage": false
+      "hasDetailPage": true
     },
     {
-      "id": "ai-22",
-      "slug": "the-keynote-had-me-at-hello-ai22",
+      "id": "ai-7",
+      "slug": "the-keynote-had-me-at-hello-ai7",
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "The Keynote Had Me at Hello",
@@ -1565,26 +1160,26 @@
         "Requires basic configuration or hosting environment",
         "Open-source tools move fast — verify version compatibility"
       ],
-      "hasDetailPage": false
+      "hasDetailPage": true
     },
     {
-      "id": "ai-23",
-      "slug": "execution-is-cheap-now-attention-isn-t-ai23",
+      "id": "ai-8",
+      "slug": "ai-agent-guardrails-the-caf-s-new-barista-did-exactly-what-it-wa-ai8",
       "category": "ai",
       "categoryLabel": "Dev.to AI",
-      "title": "Execution Is Cheap Now. Attention Isn't.",
-      "subtitle": "Dev.to AI • discuss, ai • 55 signals",
-      "description": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day....",
-      "badge": "♥ 55",
-      "metricPrimary": "discuss, ai",
-      "metricSecondary": "55 Stars/Reactions",
+      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+      "subtitle": "Dev.to AI • ai, security • 58 signals",
+      "description": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints.  No...",
+      "badge": "♥ 58",
+      "metricPrimary": "ai, security",
+      "metricSecondary": "58 Stars/Reactions",
       "ratingText": "Dev.to AI",
-      "ratingScore": 55,
+      "ratingScore": 58,
       "thumb": "",
-      "outboundUrl": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl?utm_source=autopulse&utm_medium=ai-radar",
+      "outboundUrl": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430?utm_source=autopulse&utm_medium=ai-radar",
       "partnerLinks": [],
       "pros": [
-        "Active community traction (55 stars/reactions)",
+        "Active community traction (58 stars/reactions)",
         "Zero upfront license cost to inspect and prototype",
         "Easily pairable with cloud cron jobs and serverless automation"
       ],
@@ -1592,11 +1187,38 @@
         "Requires basic configuration or hosting environment",
         "Open-source tools move fast — verify version compatibility"
       ],
-      "hasDetailPage": false
+      "hasDetailPage": true
     },
     {
-      "id": "ai-24",
-      "slug": "our-product-hunt-demo-took-blender-claude-four-laptops-and-a-far-ai24",
+      "id": "ai-9",
+      "slug": "execution-is-cheap-now-attention-isn-t-ai9",
+      "category": "ai",
+      "categoryLabel": "Dev.to AI",
+      "title": "Execution Is Cheap Now. Attention Isn't.",
+      "subtitle": "Dev.to AI • discuss, ai • 56 signals",
+      "description": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day....",
+      "badge": "♥ 56",
+      "metricPrimary": "discuss, ai",
+      "metricSecondary": "56 Stars/Reactions",
+      "ratingText": "Dev.to AI",
+      "ratingScore": 56,
+      "thumb": "",
+      "outboundUrl": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl?utm_source=autopulse&utm_medium=ai-radar",
+      "partnerLinks": [],
+      "pros": [
+        "Active community traction (56 stars/reactions)",
+        "Zero upfront license cost to inspect and prototype",
+        "Easily pairable with cloud cron jobs and serverless automation"
+      ],
+      "cons": [
+        "Requires basic configuration or hosting environment",
+        "Open-source tools move fast — verify version compatibility"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "ai-10",
+      "slug": "our-product-hunt-demo-took-blender-claude-four-laptops-and-a-far-ai10",
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
@@ -1619,11 +1241,11 @@
         "Requires basic configuration or hosting environment",
         "Open-source tools move fast — verify version compatibility"
       ],
-      "hasDetailPage": false
+      "hasDetailPage": true
     },
     {
-      "id": "ai-25",
-      "slug": "code-review-in-the-age-of-coding-agents-reviewing-code-without-l-ai25",
+      "id": "ai-11",
+      "slug": "code-review-in-the-age-of-coding-agents-reviewing-code-without-l-ai11",
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "Code Review in the Age of Coding Agents: Reviewing Code Without Looking at a Single Line of Code",
@@ -1646,38 +1268,11 @@
         "Requires basic configuration or hosting environment",
         "Open-source tools move fast — verify version compatibility"
       ],
-      "hasDetailPage": false
+      "hasDetailPage": true
     },
     {
-      "id": "ai-26",
-      "slug": "ai-agent-guardrails-the-caf-s-new-barista-did-exactly-what-it-wa-ai26",
-      "category": "ai",
-      "categoryLabel": "Dev.to AI",
-      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
-      "subtitle": "Dev.to AI • ai, security • 44 signals",
-      "description": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints.  No...",
-      "badge": "♥ 44",
-      "metricPrimary": "ai, security",
-      "metricSecondary": "44 Stars/Reactions",
-      "ratingText": "Dev.to AI",
-      "ratingScore": 44,
-      "thumb": "",
-      "outboundUrl": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430?utm_source=autopulse&utm_medium=ai-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Active community traction (44 stars/reactions)",
-        "Zero upfront license cost to inspect and prototype",
-        "Easily pairable with cloud cron jobs and serverless automation"
-      ],
-      "cons": [
-        "Requires basic configuration or hosting environment",
-        "Open-source tools move fast — verify version compatibility"
-      ],
-      "hasDetailPage": false
-    },
-    {
-      "id": "ai-27",
-      "slug": "does-a-second-gemini-agent-improve-travel-disruption-triage-ai27",
+      "id": "ai-12",
+      "slug": "does-a-second-gemini-agent-improve-travel-disruption-triage-ai12",
       "category": "ai",
       "categoryLabel": "Dev.to AI",
       "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
@@ -1700,11 +1295,281 @@
         "Requires basic configuration or hosting environment",
         "Open-source tools move fast — verify version compatibility"
       ],
-      "hasDetailPage": false
+      "hasDetailPage": true
     },
     {
       "id": "job-1",
-      "slug": "erp-consultant-m-w-d-enterdata-consulting-gmbh-job1",
+      "slug": "senior-partner-manager-channels-central-emea-datadog-job1",
+      "category": "job",
+      "categoryLabel": "Remote Job",
+      "title": "Senior Partner Manager - Channels (Central EMEA)",
+      "subtitle": "Datadog • Remote (Remote)",
+      "description": "Hiring at Datadog (Remote (Remote)). Skills & tags: Channels & Alliances.",
+      "badge": "REMOTE",
+      "metricPrimary": "Datadog",
+      "metricSecondary": "Remote (Remote)",
+      "ratingText": "Channels & Alliances",
+      "ratingScore": 90,
+      "thumb": "",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-partner-manager-channels-central-emea-424136?utm_source=autopulse&utm_medium=jobs-radar",
+      "partnerLinks": [],
+      "pros": [
+        "Direct application listing at Datadog",
+        "Tagged stack: Channels & Alliances",
+        "Updated automatically every 6 hours"
+      ],
+      "cons": [
+        "Competitive global applicant pool — tailor resume keywords",
+        "Check timezone overlap requirements before applying"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "job-2",
+      "slug": "pflichtpraktikum-als-grafikdesigner-gn-sofatutor-gmbh-job2",
+      "category": "job",
+      "categoryLabel": "Remote Job",
+      "title": "Pflichtpraktikum als Grafikdesigner (gn)",
+      "subtitle": "sofatutor GmbH • Remote (Homeoffice)",
+      "description": "Hiring at sofatutor GmbH (Remote (Homeoffice)). Skills & tags: Content, Remote.",
+      "badge": "REMOTE",
+      "metricPrimary": "sofatutor GmbH",
+      "metricSecondary": "Remote (Homeoffice)",
+      "ratingText": "Content • Remote",
+      "ratingScore": 90,
+      "thumb": "",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/sofatutor-gmbh/remote-pflichtpraktikum-als-grafikdesigner-gn-berlin-380347?utm_source=autopulse&utm_medium=jobs-radar",
+      "partnerLinks": [],
+      "pros": [
+        "Direct application listing at sofatutor GmbH",
+        "Tagged stack: Content, Remote",
+        "Updated automatically every 6 hours"
+      ],
+      "cons": [
+        "Competitive global applicant pool — tailor resume keywords",
+        "Check timezone overlap requirements before applying"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "job-3",
+      "slug": "qa-automation-engineer-backend-ideasoft-job3",
+      "category": "job",
+      "categoryLabel": "Remote Job",
+      "title": "QA Automation Engineer (Backend)",
+      "subtitle": "Ideasoft • Remote (Remote)",
+      "description": "Hiring at Ideasoft (Remote (Remote)). Skills & tags: Dedicated Engineering Teams.",
+      "badge": "REMOTE",
+      "metricPrimary": "Ideasoft",
+      "metricSecondary": "Remote (Remote)",
+      "ratingText": "Dedicated Engineering Teams",
+      "ratingScore": 90,
+      "thumb": "",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912?utm_source=autopulse&utm_medium=jobs-radar",
+      "partnerLinks": [],
+      "pros": [
+        "Direct application listing at Ideasoft",
+        "Tagged stack: Dedicated Engineering Teams",
+        "Updated automatically every 6 hours"
+      ],
+      "cons": [
+        "Competitive global applicant pool — tailor resume keywords",
+        "Check timezone overlap requirements before applying"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "job-4",
+      "slug": "junior-software-data-engineer-cow-dao-job4",
+      "category": "job",
+      "categoryLabel": "Remote Job",
+      "title": "Junior Software/Data Engineer",
+      "subtitle": "CoW DAO • Remote (Remote)",
+      "description": "Hiring at CoW DAO (Remote (Remote)). Skills & tags: Engineering.",
+      "badge": "REMOTE",
+      "metricPrimary": "CoW DAO",
+      "metricSecondary": "Remote (Remote)",
+      "ratingText": "Engineering",
+      "ratingScore": 90,
+      "thumb": "",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655?utm_source=autopulse&utm_medium=jobs-radar",
+      "partnerLinks": [],
+      "pros": [
+        "Direct application listing at CoW DAO",
+        "Tagged stack: Engineering",
+        "Updated automatically every 6 hours"
+      ],
+      "cons": [
+        "Competitive global applicant pool — tailor resume keywords",
+        "Check timezone overlap requirements before applying"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "job-5",
+      "slug": "senior-sales-research-specialist-sdr-dach-n2jsoft-job5",
+      "category": "job",
+      "categoryLabel": "Remote Job",
+      "title": "Senior Sales Research Specialist (SDR) - DACH",
+      "subtitle": "N2JSoft • Remote (Poste à distance)",
+      "description": "Hiring at N2JSoft (Remote (Poste à distance)). Skills & tags: Sales, Remote.",
+      "badge": "REMOTE",
+      "metricPrimary": "N2JSoft",
+      "metricSecondary": "Remote (Poste à distance)",
+      "ratingText": "Sales • Remote",
+      "ratingScore": 90,
+      "thumb": "",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/n2jsoft/remote-senior-sales-research-specialist-sdr-dach-koln-421200?utm_source=autopulse&utm_medium=jobs-radar",
+      "partnerLinks": [],
+      "pros": [
+        "Direct application listing at N2JSoft",
+        "Tagged stack: Sales, Remote",
+        "Updated automatically every 6 hours"
+      ],
+      "cons": [
+        "Competitive global applicant pool — tailor resume keywords",
+        "Check timezone overlap requirements before applying"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "job-6",
+      "slug": "kubernetes-administrator-private-cloud-engineer-m-w-d-virtual7-g-job6",
+      "category": "job",
+      "categoryLabel": "Remote Job",
+      "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
+      "subtitle": "virtual7 GmbH • Remote (Homeoffice)",
+      "description": "Hiring at virtual7 GmbH (Remote (Homeoffice)). Skills & tags: Customer Cluster Justice, Remote.",
+      "badge": "REMOTE",
+      "metricPrimary": "virtual7 GmbH",
+      "metricSecondary": "Remote (Homeoffice)",
+      "ratingText": "Customer Cluster Justice • Remote",
+      "ratingScore": 90,
+      "thumb": "",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044?utm_source=autopulse&utm_medium=jobs-radar",
+      "partnerLinks": [],
+      "pros": [
+        "Direct application listing at virtual7 GmbH",
+        "Tagged stack: Customer Cluster Justice, Remote",
+        "Updated automatically every 6 hours"
+      ],
+      "cons": [
+        "Competitive global applicant pool — tailor resume keywords",
+        "Check timezone overlap requirements before applying"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "job-7",
+      "slug": "data-analytics-engineer-m-w-d-virtual7-gmbh-job7",
+      "category": "job",
+      "categoryLabel": "Remote Job",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "subtitle": "virtual7 GmbH • Remote (Homeoffice)",
+      "description": "Hiring at virtual7 GmbH (Remote (Homeoffice)). Skills & tags: Customer Cluster Defense & Public Security, Remote.",
+      "badge": "REMOTE",
+      "metricPrimary": "virtual7 GmbH",
+      "metricSecondary": "Remote (Homeoffice)",
+      "ratingText": "Customer Cluster Defense & Public Security • Remote",
+      "ratingScore": 90,
+      "thumb": "",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-479589?utm_source=autopulse&utm_medium=jobs-radar",
+      "partnerLinks": [],
+      "pros": [
+        "Direct application listing at virtual7 GmbH",
+        "Tagged stack: Customer Cluster Defense & Public Security, Remote",
+        "Updated automatically every 6 hours"
+      ],
+      "cons": [
+        "Competitive global applicant pool — tailor resume keywords",
+        "Check timezone overlap requirements before applying"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "job-8",
+      "slug": "senior-gca-infrastructure-engineer-m-w-d-virtual7-gmbh-job8",
+      "category": "job",
+      "categoryLabel": "Remote Job",
+      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+      "subtitle": "virtual7 GmbH • Remote (Homeoffice)",
+      "description": "Hiring at virtual7 GmbH (Remote (Homeoffice)). Skills & tags: Customer Cluster Defense & Public Security, Remote.",
+      "badge": "REMOTE",
+      "metricPrimary": "virtual7 GmbH",
+      "metricSecondary": "Remote (Homeoffice)",
+      "ratingText": "Customer Cluster Defense & Public Security • Remote",
+      "ratingScore": 90,
+      "thumb": "",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-384387?utm_source=autopulse&utm_medium=jobs-radar",
+      "partnerLinks": [],
+      "pros": [
+        "Direct application listing at virtual7 GmbH",
+        "Tagged stack: Customer Cluster Defense & Public Security, Remote",
+        "Updated automatically every 6 hours"
+      ],
+      "cons": [
+        "Competitive global applicant pool — tailor resume keywords",
+        "Check timezone overlap requirements before applying"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "job-9",
+      "slug": "cloud-devsecops-engineer-software-supply-chain-security-m-w-d-vi-job9",
+      "category": "job",
+      "categoryLabel": "Remote Job",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "subtitle": "virtual7 GmbH • Remote (Homeoffice)",
+      "description": "Hiring at virtual7 GmbH (Remote (Homeoffice)). Skills & tags: Customer Cluster Defense & Public Security, Remote.",
+      "badge": "REMOTE",
+      "metricPrimary": "virtual7 GmbH",
+      "metricSecondary": "Remote (Homeoffice)",
+      "ratingText": "Customer Cluster Defense & Public Security • Remote",
+      "ratingScore": 90,
+      "thumb": "",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-410904?utm_source=autopulse&utm_medium=jobs-radar",
+      "partnerLinks": [],
+      "pros": [
+        "Direct application listing at virtual7 GmbH",
+        "Tagged stack: Customer Cluster Defense & Public Security, Remote",
+        "Updated automatically every 6 hours"
+      ],
+      "cons": [
+        "Competitive global applicant pool — tailor resume keywords",
+        "Check timezone overlap requirements before applying"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "job-10",
+      "slug": "it-projektmanager-projektcontrolling-qualit-tssicherung-m-w-d-vi-job10",
+      "category": "job",
+      "categoryLabel": "Remote Job",
+      "title": "IT-Projektmanager – Projektcontrolling & Qualitätssicherung (m/w/d)",
+      "subtitle": "virtual7 GmbH • Remote (Homeoffice)",
+      "description": "Hiring at virtual7 GmbH (Remote (Homeoffice)). Skills & tags: Customer Cluster Social Security, Remote.",
+      "badge": "REMOTE",
+      "metricPrimary": "virtual7 GmbH",
+      "metricSecondary": "Remote (Homeoffice)",
+      "ratingText": "Customer Cluster Social Security • Remote",
+      "ratingScore": 90,
+      "thumb": "",
+      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-it-projektmanager-projektcontrolling-qualitatssicherung-bonn-169400?utm_source=autopulse&utm_medium=jobs-radar",
+      "partnerLinks": [],
+      "pros": [
+        "Direct application listing at virtual7 GmbH",
+        "Tagged stack: Customer Cluster Social Security, Remote",
+        "Updated automatically every 6 hours"
+      ],
+      "cons": [
+        "Competitive global applicant pool — tailor resume keywords",
+        "Check timezone overlap requirements before applying"
+      ],
+      "hasDetailPage": true
+    },
+    {
+      "id": "job-11",
+      "slug": "erp-consultant-m-w-d-enterdata-consulting-gmbh-job11",
       "category": "job",
       "categoryLabel": "Remote Job",
       "title": "ERP-Consultant (m/w/d)",
@@ -1730,24 +1595,24 @@
       "hasDetailPage": true
     },
     {
-      "id": "job-2",
-      "slug": "senior-devops-engineer-remote-full-time-lumiform-job2",
+      "id": "job-12",
+      "slug": "staff-engineer-pennylane-sas-job12",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "Senior DevOps Engineer (remote, full-time)",
-      "subtitle": "Lumiform • Remote (Berlin)",
-      "description": "Hiring at Lumiform (Remote (Berlin)). Skills & tags: Remote, System and Network Administration.",
+      "title": "Staff Engineer",
+      "subtitle": "Pennylane SAS • Remote (Remote)",
+      "description": "Hiring at Pennylane SAS (Remote (Remote)). Skills & tags: Tech.",
       "badge": "REMOTE",
-      "metricPrimary": "Lumiform",
-      "metricSecondary": "Remote (Berlin)",
-      "ratingText": "Remote • System and Network Administration",
+      "metricPrimary": "Pennylane SAS",
+      "metricSecondary": "Remote (Remote)",
+      "ratingText": "Tech",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/lumiform/senior-devops-engineer-remote-full-time-berlin-59249?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/remote-staff-engineer-423749?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at Lumiform",
-        "Tagged stack: Remote, System and Network Administration",
+        "Direct application listing at Pennylane SAS",
+        "Tagged stack: Tech",
         "Updated automatically every 6 hours"
       ],
       "cons": [
@@ -1757,197 +1622,35 @@
       "hasDetailPage": true
     },
     {
-      "id": "job-3",
-      "slug": "client-success-manager-100-remote-m-w-d-digistore24-job3",
+      "id": "job-13",
+      "slug": "product-manager-skycell-ag-job13",
       "category": "job",
       "categoryLabel": "Remote Job",
-      "title": "Client Success Manager - 100% Remote (m/w/d)",
-      "subtitle": "Digistore24 • Remote (Hanover)",
-      "description": "Hiring at Digistore24 (Remote (Hanover)). Skills & tags: Remote, Customer Service.",
+      "title": "Product Manager",
+      "subtitle": "SkyCell AG • Remote (Remote job)",
+      "description": "Hiring at SkyCell AG (Remote (Remote job)). Skills & tags: Product, Remote.",
       "badge": "REMOTE",
-      "metricPrimary": "Digistore24",
-      "metricSecondary": "Remote (Hanover)",
-      "ratingText": "Remote • Customer Service",
-      "ratingScore": 90,
-      "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-101960?utm_source=autopulse&utm_medium=jobs-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Direct application listing at Digistore24",
-        "Tagged stack: Remote, Customer Service",
-        "Updated automatically every 6 hours"
-      ],
-      "cons": [
-        "Competitive global applicant pool — tailor resume keywords",
-        "Check timezone overlap requirements before applying"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "job-4",
-      "slug": "automation-engineer-m-w-d-group24-ag-job4",
-      "category": "job",
-      "categoryLabel": "Remote Job",
-      "title": "Automation Engineer (m/w/d)",
-      "subtitle": "group24 AG • Remote (Düsseldorf)",
-      "description": "Hiring at group24 AG (Remote (Düsseldorf)). Skills & tags: Remote, Software Development.",
-      "badge": "REMOTE",
-      "metricPrimary": "group24 AG",
-      "metricSecondary": "Remote (Düsseldorf)",
-      "ratingText": "Remote • Software Development",
-      "ratingScore": 90,
-      "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298?utm_source=autopulse&utm_medium=jobs-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Direct application listing at group24 AG",
-        "Tagged stack: Remote, Software Development",
-        "Updated automatically every 6 hours"
-      ],
-      "cons": [
-        "Competitive global applicant pool — tailor resume keywords",
-        "Check timezone overlap requirements before applying"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "job-5",
-      "slug": "prozessanalyst-in-m-w-d-argus-riskmanagement-gmbh-job5",
-      "category": "job",
-      "categoryLabel": "Remote Job",
-      "title": "Prozessanalyst/in (m/w/d)",
-      "subtitle": "argus-Riskmanagement GmbH • Remote (Berlin)",
-      "description": "Hiring at argus-Riskmanagement GmbH (Remote (Berlin)). Skills & tags: Remote, Business Analyst.",
-      "badge": "REMOTE",
-      "metricPrimary": "argus-Riskmanagement GmbH",
-      "metricSecondary": "Remote (Berlin)",
-      "ratingText": "Remote • Business Analyst",
-      "ratingScore": 90,
-      "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/argus-riskmanagement-gmbh/prozessanalyst-in-berlin-250024?utm_source=autopulse&utm_medium=jobs-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Direct application listing at argus-Riskmanagement GmbH",
-        "Tagged stack: Remote, Business Analyst",
-        "Updated automatically every 6 hours"
-      ],
-      "cons": [
-        "Competitive global applicant pool — tailor resume keywords",
-        "Check timezone overlap requirements before applying"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "job-6",
-      "slug": "berater-in-risiko-und-qualit-tsmanagement-m-w-d-argus-riskmanage-job6",
-      "category": "job",
-      "categoryLabel": "Remote Job",
-      "title": "Berater/in Risiko- und Qualitätsmanagement (m/w/d)",
-      "subtitle": "argus-Riskmanagement GmbH • Remote (Berlin)",
-      "description": "Hiring at argus-Riskmanagement GmbH (Remote (Berlin)). Skills & tags: Remote, Quality Management.",
-      "badge": "REMOTE",
-      "metricPrimary": "argus-Riskmanagement GmbH",
-      "metricSecondary": "Remote (Berlin)",
-      "ratingText": "Remote • Quality Management",
-      "ratingScore": 90,
-      "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/argus-riskmanagement-gmbh/berater-in-risiko-und-qualitatsmanagement-berlin-434740?utm_source=autopulse&utm_medium=jobs-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Direct application listing at argus-Riskmanagement GmbH",
-        "Tagged stack: Remote, Quality Management",
-        "Updated automatically every 6 hours"
-      ],
-      "cons": [
-        "Competitive global applicant pool — tailor resume keywords",
-        "Check timezone overlap requirements before applying"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "job-7",
-      "slug": "incident-responder-cert-m-w-d-c-cure-gesch-ftsbereich-der-megama-job7",
-      "category": "job",
-      "categoryLabel": "Remote Job",
-      "title": "Incident Responder (CERT) (m/w/d)",
-      "subtitle": "c.cure - Geschäftsbereich der Megamaris GmbH • Remote (Berlin)",
-      "description": "Hiring at c.cure - Geschäftsbereich der Megamaris GmbH (Remote (Berlin)). Skills & tags: Remote, IT Security.",
-      "badge": "REMOTE",
-      "metricPrimary": "c.cure - Geschäftsbereich der Megamaris GmbH",
-      "metricSecondary": "Remote (Berlin)",
-      "ratingText": "Remote • IT Security",
-      "ratingScore": 90,
-      "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/ccure-geschaftsbereich-der-megamaris-gmbh/incident-responder-cert-berlin-212818?utm_source=autopulse&utm_medium=jobs-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Direct application listing at c.cure - Geschäftsbereich der Megamaris GmbH",
-        "Tagged stack: Remote, IT Security",
-        "Updated automatically every 6 hours"
-      ],
-      "cons": [
-        "Competitive global applicant pool — tailor resume keywords",
-        "Check timezone overlap requirements before applying"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "job-8",
-      "slug": "werkstudent-user-support-m-w-d-15-bis-20-std-woche-deutschlandwe-job8",
-      "category": "job",
-      "categoryLabel": "Remote Job",
-      "title": "Werkstudent User Support (m/w/d), 15 bis 20 Std./Woche, deutschlandweit im Home Office",
-      "subtitle": "Hrmony GmbH • Remote (Berlin)",
-      "description": "Hiring at Hrmony GmbH (Remote (Berlin)). Skills & tags: Remote, Customer Service.",
-      "badge": "REMOTE",
-      "metricPrimary": "Hrmony GmbH",
-      "metricSecondary": "Remote (Berlin)",
-      "ratingText": "Remote • Customer Service",
-      "ratingScore": 90,
-      "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/werkstudent-user-support-15-bis-20-std-woche-deutschlandweit-im-home-office-berlin-232553?utm_source=autopulse&utm_medium=jobs-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Direct application listing at Hrmony GmbH",
-        "Tagged stack: Remote, Customer Service",
-        "Updated automatically every 6 hours"
-      ],
-      "cons": [
-        "Competitive global applicant pool — tailor resume keywords",
-        "Check timezone overlap requirements before applying"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "job-9",
-      "slug": "sql-developer-ai-prompting-context-engineering-bromcom-computers-job9",
-      "category": "job",
-      "categoryLabel": "Remote Job",
-      "title": "SQL Developer – AI Prompting & Context Engineering",
-      "subtitle": "Bromcom Computers Plc • Remote (Remote job)",
-      "description": "Hiring at Bromcom Computers Plc (Remote (Remote job)). Skills & tags: Software & QA, Remote.",
-      "badge": "REMOTE",
-      "metricPrimary": "Bromcom Computers Plc",
+      "metricPrimary": "SkyCell AG",
       "metricSecondary": "Remote (Remote job)",
-      "ratingText": "Software & QA • Remote",
+      "ratingText": "Product • Remote",
       "ratingScore": 90,
       "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-sql-developer-ai-prompting-context-engineering-bromley-362393?utm_source=autopulse&utm_medium=jobs-radar",
+      "outboundUrl": "https://www.arbeitnow.ch/jobs/companies/skycell-ag/remote-product-manager-zurich-152623?utm_source=autopulse&utm_medium=jobs-radar",
       "partnerLinks": [],
       "pros": [
-        "Direct application listing at Bromcom Computers Plc",
-        "Tagged stack: Software & QA, Remote",
+        "Direct application listing at SkyCell AG",
+        "Tagged stack: Product, Remote",
         "Updated automatically every 6 hours"
       ],
       "cons": [
         "Competitive global applicant pool — tailor resume keywords",
         "Check timezone overlap requirements before applying"
       ],
-      "hasDetailPage": true
+      "hasDetailPage": false
     },
     {
-      "id": "job-10",
-      "slug": "head-of-industrial-product-security-a-cyberunity-ag-job10",
+      "id": "job-14",
+      "slug": "head-of-industrial-product-security-a-cyberunity-ag-job14",
       "category": "job",
       "categoryLabel": "Remote Job",
       "title": "Head of Industrial Product Security (a)",
@@ -1970,11 +1673,11 @@
         "Competitive global applicant pool — tailor resume keywords",
         "Check timezone overlap requirements before applying"
       ],
-      "hasDetailPage": true
+      "hasDetailPage": false
     },
     {
-      "id": "job-11",
-      "slug": "business-information-security-officer-a-cyberunity-ag-job11",
+      "id": "job-15",
+      "slug": "business-information-security-officer-a-cyberunity-ag-job15",
       "category": "job",
       "categoryLabel": "Remote Job",
       "title": "Business Information Security Officer (a)",
@@ -1991,114 +1694,6 @@
       "pros": [
         "Direct application listing at cyberunity AG",
         "Tagged stack: Remote, IT Security",
-        "Updated automatically every 6 hours"
-      ],
-      "cons": [
-        "Competitive global applicant pool — tailor resume keywords",
-        "Check timezone overlap requirements before applying"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "job-12",
-      "slug": "senior-account-executive-commercial-accounts-veeamsoftware-job12",
-      "category": "job",
-      "categoryLabel": "Remote Job",
-      "title": "Senior Account Executive, Commercial Accounts",
-      "subtitle": "veeamsoftware • Remote (Remote)",
-      "description": "Hiring at veeamsoftware (Remote (Remote)). Skills & tags: Field Sales, Central 1000030.",
-      "badge": "REMOTE",
-      "metricPrimary": "veeamsoftware",
-      "metricSecondary": "Remote (Remote)",
-      "ratingText": "Field Sales • Central 1000030",
-      "ratingScore": 90,
-      "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.ch/jobs/companies/veeamsoftware/remote-senior-account-executive-commercial-accounts-49623?utm_source=autopulse&utm_medium=jobs-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Direct application listing at veeamsoftware",
-        "Tagged stack: Field Sales, Central 1000030",
-        "Updated automatically every 6 hours"
-      ],
-      "cons": [
-        "Competitive global applicant pool — tailor resume keywords",
-        "Check timezone overlap requirements before applying"
-      ],
-      "hasDetailPage": true
-    },
-    {
-      "id": "job-13",
-      "slug": "software-test-engineer-swisspeak-partners-gmbh-job13",
-      "category": "job",
-      "categoryLabel": "Remote Job",
-      "title": "Software Test Engineer",
-      "subtitle": "SwissPeak Partners GmbH • Remote (Remote job)",
-      "description": "Hiring at SwissPeak Partners GmbH (Remote (Remote job)). Skills & tags: Software Engineering, Remote.",
-      "badge": "REMOTE",
-      "metricPrimary": "SwissPeak Partners GmbH",
-      "metricSecondary": "Remote (Remote job)",
-      "ratingText": "Software Engineering • Remote",
-      "ratingScore": 90,
-      "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-251408?utm_source=autopulse&utm_medium=jobs-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Direct application listing at SwissPeak Partners GmbH",
-        "Tagged stack: Software Engineering, Remote",
-        "Updated automatically every 6 hours"
-      ],
-      "cons": [
-        "Competitive global applicant pool — tailor resume keywords",
-        "Check timezone overlap requirements before applying"
-      ],
-      "hasDetailPage": false
-    },
-    {
-      "id": "job-14",
-      "slug": "head-of-customer-success-loyalty-and-partner-platforms-b2b-qiibe-job14",
-      "category": "job",
-      "categoryLabel": "Remote Job",
-      "title": "Head of Customer Success - Loyalty and Partner Platforms (B2B)",
-      "subtitle": "qiibee • Remote (Zug)",
-      "description": "Hiring at qiibee (Remote (Zug)). Skills & tags: Remote, Customer Service.",
-      "badge": "REMOTE",
-      "metricPrimary": "qiibee",
-      "metricSecondary": "Remote (Zug)",
-      "ratingText": "Remote • Customer Service",
-      "ratingScore": 90,
-      "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.ch/jobs/companies/qiibee/head-of-customer-success-loyalty-and-partner-platforms-b2b-zug-235341?utm_source=autopulse&utm_medium=jobs-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Direct application listing at qiibee",
-        "Tagged stack: Remote, Customer Service",
-        "Updated automatically every 6 hours"
-      ],
-      "cons": [
-        "Competitive global applicant pool — tailor resume keywords",
-        "Check timezone overlap requirements before applying"
-      ],
-      "hasDetailPage": false
-    },
-    {
-      "id": "job-15",
-      "slug": "machine-learning-engineer-m-f-d-hilobyaktiia-job15",
-      "category": "job",
-      "categoryLabel": "Remote Job",
-      "title": "Machine Learning Engineer (m/f/d)",
-      "subtitle": "Hilobyaktiia • Remote (Switzerland)",
-      "description": "Hiring at Hilobyaktiia (Remote (Switzerland)). Skills & tags: Medical Devices, Software Engineering, Remote.",
-      "badge": "REMOTE",
-      "metricPrimary": "Hilobyaktiia",
-      "metricSecondary": "Remote (Switzerland)",
-      "ratingText": "Medical Devices • Software Engineering • Remote",
-      "ratingScore": 90,
-      "thumb": "",
-      "outboundUrl": "https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829?utm_source=autopulse&utm_medium=jobs-radar",
-      "partnerLinks": [],
-      "pros": [
-        "Direct application listing at Hilobyaktiia",
-        "Tagged stack: Medical Devices, Software Engineering, Remote",
         "Updated automatically every 6 hours"
       ],
       "cons": [
